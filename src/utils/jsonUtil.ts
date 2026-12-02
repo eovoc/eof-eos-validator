@@ -20,5 +20,10 @@ export function toJsonDataUrl(value: unknown): string {
     bytes.forEach((byte) => {
         binary += String.fromCharCode(byte);
     });
-    return `data:application/json;base64,${btoa(binary)}`;
+
+    // PUBLIC_URL is only a path (e.g. "/eof-eos-validator", or "" in dev), so resolve it
+    // against the current page origin to get an absolute URL.
+    const origin = new URL(`${process.env.PUBLIC_URL}/schemas/`, window.location.origin).href;
+
+    return `data:application/json;origin=${origin};base64,${btoa(binary)}`;
 }
