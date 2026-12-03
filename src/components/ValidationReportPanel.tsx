@@ -1,5 +1,4 @@
 import {ValidationReport} from "../types/ValidationResult";
-import {prettyPrint} from "../utils/jsonUtil";
 import ErrorList from "./ErrorList";
 
 function SchemaLabel({schema}:{schema: string}) {

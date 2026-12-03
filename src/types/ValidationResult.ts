@@ -1,5 +1,4 @@
 import { ErrorObject } from "ajv";
-import {OgcValidationMode} from "../config";
 
 export interface ValidationResult {
     valid: boolean;

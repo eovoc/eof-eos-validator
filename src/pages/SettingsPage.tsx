@@ -87,7 +87,7 @@ export default function SettingsPage() {
 
   getDefaultSettings().then((defaults) => setSettings(defaults))
         .catch((err) => console.error("Failed to load default settings", err));
-  },[settings, setSettings]);
+  },[setSettings]);
 
   return (
     <>
