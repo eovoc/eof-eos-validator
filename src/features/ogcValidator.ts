@@ -45,8 +45,6 @@ export class OgcValidator implements Validator {
   }
 }
 
-export const ogcValidator: Validator = new OgcValidator();
-
 
 // type OgcValidationReport = {
 //   isValid: boolean

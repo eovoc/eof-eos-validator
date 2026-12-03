@@ -1,6 +1,7 @@
 import {useContext, useEffect, useMemo, useState} from "react";
 import { useNavigate } from "react-router";
-import { buildCustomSchema, ogcValidator } from "../features/ogcValidator";
+import { buildCustomSchema, OgcValidator } from "../features/ogcValidator";
+import { ZarrValidator} from "../features/zarrValidator";
 import FileUploadCard from "../components/FileUploadCard";
 import {ValidationReport} from "../types/ValidationResult";
 import {JsonFileContext, SettingsFileContext} from "../App";
@@ -73,6 +74,9 @@ export default function OgcValidatorPage() {
   const ready = content !== null && !parseError;
   let navigate = useNavigate();
 
+  const zarrValidator = new ZarrValidator();
+  const ogcValidator = new OgcValidator();
+
   //Reset validation result when content has changed.
   useEffect(() => {
     setResult(null);
@@ -92,7 +96,11 @@ export default function OgcValidatorPage() {
     setRuntimeError(null);
     console.log("[validator] starting validation");
     try {
-      const result = await ogcValidator.validate(content, settings?.requiredProperties ?? []);
+
+      const isZarrData = zarrValidator.isZarrData(content);
+      const result = isZarrData
+          ? await zarrValidator.validate(content, settings?.requiredProperties ?? [])
+          : await ogcValidator.validate(content, settings?.requiredProperties ?? []);
       console.log("[validator] done", result);
       setResult(result);
 
