@@ -27,7 +27,6 @@ export class OgcValidator implements Validator {
   async validate(data: unknown, mandatoryProperties: string[] = []): Promise<ValidationReport> {
 
     const mainSchema = await getMainSchema();
-    const { ogcValidationMode } = await getConfig();
 
     //Use a schema with the user-defined mandatory properties added as required, if any.
     const customSchema = await buildCustomSchema(mandatoryProperties);
