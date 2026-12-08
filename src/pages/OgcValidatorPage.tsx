@@ -27,8 +27,8 @@ export default function OgcValidatorPage() {
   // data: URL of the custom schema (main schema + user-defined mandatory properties), if any.
   const [customSchemaUrl, setCustomSchemaUrl] = useState<string | null>(null);
   const [defaultSchemaUrl, setDefaultSchemaUrl] = useState<string | null>(null);
-  const [dqcSchemaUrl] = useState(process.env.PUBLIC_URL+"/schemas/dqc.json");
-  const [mdjSchemaUrl] = useState(process.env.PUBLIC_URL+"/schemas/mdj.json");
+  const [dqcSchemaUrl] = useState("https://eovoc.github.io/eof-eos-validator/schemas/dqc.json");
+  const [mdjSchemaUrl] = useState("https://eovoc.github.io/eof-eos-validator/schemas/mdj.json");
 
   useEffect(() => {
     let cancelled = false;
@@ -74,10 +74,10 @@ export default function OgcValidatorPage() {
             [ <a href={customSchemaUrl} download="EOPF-EOS Metadata Schema customized">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+customSchemaUrl} target="_blank" rel="noreferrer">Viewer</a> ]
           </li>}
           <li>
-            ISO 19115-4 Data Quality Metadata Schema (dqc.json) [ <a href={dqcSchemaUrl} download="dqc.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+dqcSchemaUrl} target="_blank" rel="noreferrer">Viewer</a> ]
+            ISO 19115-4 Data Quality Metadata Schema (dqc.json) [ <a href={dqcSchemaUrl} download="dqc.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+encodeURI(dqcSchemaUrl)} target="_blank" rel="noreferrer">Viewer</a> ]
           </li>
           <li>
-            ISO 19115-4 Resource Lineage Metadata Schema (mdj.json) [ <a href={mdjSchemaUrl} download="mdj.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+mdjSchemaUrl} target="_blank" rel="noreferrer">Viewer</a> ]
+            ISO 19115-4 Resource Lineage Metadata Schema (mdj.json) [ <a href={mdjSchemaUrl} download="mdj.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+encodeURI(mdjSchemaUrl)} target="_blank" rel="noreferrer">Viewer</a> ]
           </li>
         </ul>
       </>,
