@@ -74,10 +74,10 @@ export default function OgcValidatorPage() {
             [ <a href={customSchemaUrl} download="EOPF-EOS Metadata Schema customized">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+customSchemaUrl} target="_blank">Viewer</a> ]
           </li>}
           <li>
-            ISO 19115-4 Data Quality Metadata Schema (dqc.json) [ <a href={dqcSchemaUrl} download="dqc.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+dqcSchemaUrl} target="_blank">Viewer</a>]
+            ISO 19115-4 Data Quality Metadata Schema (dqc.json) [ <a href={dqcSchemaUrl} download="dqc.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+dqcSchemaUrl} target="_blank">Viewer</a> ]
           </li>
           <li>
-            ISO 19115-4 Resource Lineage Metadata Schema (mdj.json) [ <a href={mdjSchemaUrl} download="mdj.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+mdjSchemaUrl} target="_blank">Viewer</a>]
+            ISO 19115-4 Resource Lineage Metadata Schema (mdj.json) [ <a href={mdjSchemaUrl} download="mdj.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+mdjSchemaUrl} target="_blank">Viewer</a> ]
           </li>
         </ul>
       </>,
