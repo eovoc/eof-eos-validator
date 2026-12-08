@@ -28,6 +28,8 @@ export default function OgcValidatorPage() {
   // data: URL of the custom schema (main schema + user-defined mandatory properties), if any.
   const [customSchemaUrl, setCustomSchemaUrl] = useState<string | null>(null);
   const [defaultSchemaUrl, setDefaultSchemaUrl] = useState<string | null>(null);
+  const [dqcSchemaUrl] = useState(process.env.PUBLIC_URL+"/schemas/dqc.json");
+  const [mdjSchemaUrl] = useState(process.env.PUBLIC_URL+"/schemas/mdj.json");
 
   useEffect(() => {
     let cancelled = false;
@@ -57,16 +59,30 @@ export default function OgcValidatorPage() {
 
   // Rebuilt only when a schema URL changes (they are the only variable parts).
   const documentation = useMemo(() =>
-      "## References\n" +
-      "\n" +
-      "- [EO Metadata](https://eof-eos.io.esa.int/eopf-eos/data-model/6-metadata.html)\n" +
-      "- [EOF-EOS Thesaurus](https://emc.spacebel.be/eof-eos/thesaurus/en/)\n" +
-      (defaultSchemaUrl ?`- EOPF-EOS Metadata Schema (default) \[[Download](${defaultSchemaUrl}) | [Viewer](https://eovoc.github.io/schema-viewer?schema=https%3A%2F%2Feovoc.github.io%2Feof-eos-validator%2Fschemas%2Feof-eos-schema-strict.json)\]\n` : "") +
-      // The schemas are loaded/built asynchronously: their links appear once they are ready.
-      (customSchemaUrl ? `- EOPF-EOS Metadata Schema (custom) \[[Download](${customSchemaUrl}) | [Viewer](https://eovoc.github.io/schema-viewer/#schema=${customSchemaUrl})\]\n` : "") +
-      `- [ISO 19115-4 Data Quality Metadata Schema (dqc.json)](${process.env.PUBLIC_URL}/schemas/dqc.json)\n` +
-      `- [ISO 19115-4 Resource Lineage Metadata Schema (mdj.json)](${process.env.PUBLIC_URL}/schemas/mdj.json)`,
-    [customSchemaUrl,defaultSchemaUrl]);
+      <>
+        <h2>References</h2>
+        <ul>
+          <li>
+            <a href="https://eof-eos.io.esa.int/eopf-eos/data-model/6-metadata.html" target="_blank">EO Metadata</a>
+          </li>
+          <li>
+            <a href="https://emc.spacebel.be/eof-eos/thesaurus/en/" target="_blank">EOF-EOS Thesaurus</a>
+          </li>
+          {defaultSchemaUrl && <li>EOPF-EOS Metadata Schema (default)
+            [ <a href={defaultSchemaUrl} download="EOPF-EOS Metadata Schema">Download</a> | <a href="https://eovoc.github.io/schema-viewer?schema=https%3A%2F%2Feovoc.github.io%2Feof-eos-validator%2Fschemas%2Feof-eos-schema-strict.json" target="_blank">Viewer</a> ]
+          </li>}
+          {customSchemaUrl && <li>EOPF-EOS Metadata Schema (custom)
+            [ <a href={customSchemaUrl} download="EOPF-EOS Metadata Schema customized">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+customSchemaUrl} target="_blank">Viewer</a> ]
+          </li>}
+          <li>
+            ISO 19115-4 Data Quality Metadata Schema (dqc.json) [ <a href={dqcSchemaUrl} download="dqc.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+dqcSchemaUrl} target="_blank">Viewer</a>]
+          </li>
+          <li>
+            ISO 19115-4 Resource Lineage Metadata Schema (mdj.json) [ <a href={mdjSchemaUrl} download="mdj.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+mdjSchemaUrl} target="_blank">Viewer</a>]
+          </li>
+        </ul>
+        </>,
+    [customSchemaUrl,defaultSchemaUrl,dqcSchemaUrl,mdjSchemaUrl]);
 
   const ready = content !== null && !parseError;
   let navigate = useNavigate();
@@ -149,7 +165,11 @@ export default function OgcValidatorPage() {
               </>
       )}
 
-      <MarkdownDocumentationPanel markdown={documentation} />
+      <div>
+        {documentation}
+      </div>
+
+      {/*<MarkdownDocumentationPanel markdown={documentation} />*/}
     </>
   );
 }
