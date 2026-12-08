@@ -9,6 +9,7 @@ import ValidationReportPanel from "../components/ValidationReportPanel";
 import ExampleSelector from "../components/ExampleSelector";
 import {toJsonDataUrl} from "../utils/jsonUtil";
 import {loadSchema} from "../utils/schemaUtil";
+import {isZarrData} from "../utils/zarrUtil";
 
 // data: URL of the default schema. Loaded once for the whole application: the page
 // reads it in a state (see below), because assigning a module variable does not re-render.
@@ -110,8 +111,8 @@ export default function OgcValidatorPage() {
     console.log("[validator] starting validation");
     try {
 
-      const isZarrData = zarrValidator.isZarrData(content);
-      const result = isZarrData
+      const isZarrContent = isZarrData(content);
+      const result = isZarrContent
           ? await zarrValidator.validate(content, settings?.requiredProperties ?? [])
           : await ogcValidator.validate(content, settings?.requiredProperties ?? []);
       console.log("[validator] done", result);

@@ -4,6 +4,7 @@ import Editor from "@monaco-editor/react";
 import {convert} from "../services/stacConverter";
 import {StacReport, stacValidator} from "../features/stacValidator";
 import StacValidationReport from "../components/StacValidationReport";
+import {extractEarthObservationMetadata, isZarrData} from "../utils/zarrUtil";
 
 export default function StacConverterPage() {
   const { content } = useContext(JsonFileContext)!;
@@ -21,7 +22,14 @@ export default function StacConverterPage() {
     setStacContent(undefined);
     try {
 
-      let conversionResult = await convert(content);
+      let data;
+      if(isZarrData(content)){
+        data = extractEarthObservationMetadata(content);
+      }else{
+        data = content;
+      }
+
+      let conversionResult = await convert(data);
       if(conversionResult.result != null){
         setStacContent(conversionResult.result)
       }else{
