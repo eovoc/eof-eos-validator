@@ -1,7 +1,6 @@
 import {ErrorObject} from "ajv/dist/2019";
 import {ValidationReport} from "../types/ValidationResult";
 import {Validator} from "../types/Validator";
-import {getConfig} from "../config";
 import {enforcePropertyAsMandatory, getValidationSchemaPath, JsonSchema} from "../utils/schemaUtil";
 import {ajv, getMainSchema} from "./ogcSchemaLoader";
 
