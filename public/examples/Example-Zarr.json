@@ -1,0 +1,105 @@
+{
+  "zarr_format": 3,
+  "node_type": "group",
+  "attributes": {
+    "Earth_Observation_Metadata": {
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.44291264,
+              -24.15261009
+            ],
+            [
+              -66.44136086,
+              -24.23036597
+            ],
+            [
+              -66.36391186,
+              -24.22904374
+            ],
+            [
+              -66.36551048,
+              -24.15129263
+            ],
+            [
+              -66.44291264,
+              -24.15261009
+            ]
+          ]
+        ]
+      },
+      "id": "FRM_TEST_L0__FEIEO__20000101T004139_20000101T023747_20261022T102518_02420_B1.zarr",
+      "properties": {
+        "acquisitionInformation": [
+            {
+            "instrument": {
+              "description": "The FORUM embedded imager (FEI) will measure in just one wavelength channel but at much higher spatial resolution to identify features contained within the FSI footprint and assist the interpretation of the FSI observations.",
+              "instrumentShortName": "S3 MWR",
+              "sensorType": "OPTICAL"
+            },
+            "platform": {
+              "orbitType": "LEO",
+              "platformSerialIdentifier": "FRM",
+              "platformShortName": "Sentinel-3B"
+            }
+          }
+        ],
+        "additionalAttributes": {
+          "orchestration_block": {
+            "creation_date": "2026-10-22T10:25:19.079673Z",
+            "creator": "FORUM_L0_DMX",
+            "file_class": "TEST",
+            "file_name": "FRM_TEST_L0__FEIEO__20000101T004139_20000101T023747_20261022T102518_02420_B1.zarr",
+            "file_type": "L0__FEIEO_",
+            "file_version": "01",
+            "mission": "FORUM",
+            "orbit_number": 2420,
+            "sensing_start": "2000-01-01T00:41:39.000030Z",
+            "sensing_stop": "2000-01-01T02:37:47.000036Z",
+            "validity_start": "2000-01-01T00:49:01.967752Z",
+            "validity_stop": "2000-01-01T02:30:23.521000Z"
+          },
+          "product_type_specific_metadata": {
+            "count_missing_sps": 0,
+            "count_sps": 32113,
+            "input_list": "FRM_TEST_RAW_FEI____20000101T004138_20000101T023747_20261022T100735,bulletina-xxxvii-014.txt"
+          }
+        },
+        "created": "2026-10-22T10:25:19.079673Z",
+        "date": "2000-01-01T00:49:01.967752Z/2000-01-01T02:30:23.521000Z",
+        "doi": "FRM_TEST_L0__FEIEO__20000101T004139_20000101T023747_20261022T102518_02420_B1",
+        "links": {
+          "measurements": [
+            {
+              "category": "DATA",
+              "href": "/measurements/<native_product>",
+              "title": "Native File",
+              "type": "application/vnd.hdfgroup.hdf5"
+            }
+          ]
+        },
+        "productInformation": {
+          "format": "zarr",
+          "processingCenter": "ESRIN",
+          "processingDate": "2026-10-22T10:25:19.079670Z",
+          "processingLevel": "2A",
+          "processingMode": "NOMINAL",
+          "processorName": "FORUM_L0_DMX",
+          "processorVersion": "01.00",
+          "productType": "L2_BSW_SPG",
+          "qualityInformation": {
+            "qualityStatus": "NOMINAL"
+          },
+          "size": 73731448,
+          "statusDetail": "",
+          "timeliness": "NOMINAL"
+        },
+        "status": "ACQUIRED",
+        "title": "L0__FEIEO_ 2000-01-01T00:41:39.000030Z02420"
+      },
+      "type": "Feature"
+    }
+  }
+}
