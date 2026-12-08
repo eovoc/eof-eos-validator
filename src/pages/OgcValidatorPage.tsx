@@ -133,7 +133,6 @@ export default function OgcValidatorPage() {
             <div className="toolbar-settings">{settings?.name} {settings?.version}</div>
         </div>
 
-
       <div className="upload-grid">
         <FileUploadCard
           key={editorKey}
