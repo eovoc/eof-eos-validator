@@ -6,7 +6,6 @@ import {ValidationReport} from "../types/ValidationResult";
 import {JsonFileContext, SettingsFileContext} from "../App";
 import ValidationReportPanel from "../components/ValidationReportPanel";
 import ExampleSelector from "../components/ExampleSelector";
-import MarkdownDocumentationPanel from "../components/MarkdownDocumentationPanel";
 import {toJsonDataUrl} from "../utils/jsonUtil";
 import {loadSchema} from "../utils/schemaUtil";
 
