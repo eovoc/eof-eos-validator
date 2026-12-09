@@ -12,7 +12,6 @@ export class ZarrValidator implements Validator {
 
         console.log("Processing zarr data");
         const contentToValidate = extractEarthObservationMetadata(data);
-        console.log("zarr content: ",contentToValidate);
 
         return  this.ogcValidator.validate(contentToValidate,mandatoryProperties);
     }
