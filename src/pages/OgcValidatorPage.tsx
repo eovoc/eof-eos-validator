@@ -80,6 +80,7 @@ export default function OgcValidatorPage() {
             ISO 19115-4 Resource Lineage Metadata Schema (mdj.json) [ <a href={mdjSchemaUrl} download="mdj.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+encodeURI(mdjSchemaUrl)} target="_blank" rel="noreferrer">Viewer</a> ]
           </li>
         </ul>
+        <br/>
       </>,
     [customSchemaUrl,defaultSchemaUrl,dqcSchemaUrl,mdjSchemaUrl]);
 
