@@ -70,10 +70,10 @@ export default function OgcValidatorPage() {
             <a href="https://emc.spacebel.be/eof-eos/thesaurus/en/" target="_blank" rel="noreferrer">EOF-EOS Thesaurus</a>
           </li>
           {defaultSchemaUrl && <li>EOPF-EOS Metadata Schema (default)
-            [ <a href={defaultSchemaUrl} download="EOPF-EOS Metadata Schema">Download</a> | <a href="https://eovoc.github.io/schema-viewer?schema=https%3A%2F%2Feovoc.github.io%2Feof-eos-validator%2Fschemas%2Feof-eos-schema-strict.json" target="_blank" rel="noreferrer">Viewer</a> ]
+            [ <a href={defaultSchemaUrl} download="eof-eos-schema.json">Download</a> | <a href="https://eovoc.github.io/schema-viewer?schema=https%3A%2F%2Feovoc.github.io%2Feof-eos-validator%2Fschemas%2Feof-eos-schema-strict.json" target="_blank" rel="noreferrer">Viewer</a> ]
           </li>}
           {customSchemaUrl && <li>EOPF-EOS Metadata Schema (custom)
-            [ <a href={customSchemaUrl} download="EOPF-EOS Metadata Schema customized">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+customSchemaUrl} target="_blank" rel="noreferrer">Viewer</a> ]
+            [ <a href={customSchemaUrl} download="eof-eos-schema-customized.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+customSchemaUrl} target="_blank" rel="noreferrer">Viewer</a> ]
           </li>}
           <li>
             ISO 19115-4 Data Quality Metadata Schema (dqc.json) [ <a href={dqcSchemaUrl} download="dqc.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+encodeURI(dqcSchemaUrl)} target="_blank" rel="noreferrer">Viewer</a> ]
