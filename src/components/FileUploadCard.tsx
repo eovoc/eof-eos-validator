@@ -1,6 +1,17 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import Editor from "@monaco-editor/react";
 import { prettyPrint } from "../utils/jsonUtil";
+import { JsonFileHandler } from "../features/fileHandler/jsonFileHandler";
+import { ZarrFileHandler } from "../features/fileHandler/zarrFileHandler";
+import { FileHandler } from "../types/FileHandler";
+
+const jsonFileHandler = new JsonFileHandler();
+const zarrFileHandler = new ZarrFileHandler();
+
+// A .zip file is a zipped Zarr store; any other file is read as JSON.
+function fileHandlerFor(f: File): FileHandler {
+  return f.name.toLowerCase().endsWith(".zip") ? zarrFileHandler : jsonFileHandler;
+}
 
 function FileUploadCard({
   label,
@@ -23,6 +34,8 @@ function FileUploadCard({
   const [file, setFile] = useState<File | null>(null);
   // const [content, setContent] = useState<unknown>(null);
   const [editorText, setEditorText] = useState(content != null ? prettyPrint(content) : "");
+  // The file whose read is in progress: a read that finishes after another file was chosen is ignored.
+  const pendingFile = useRef<File | null>(null);
 
   //Effect used to update EditJson tab after uploading a JSON file.
   // When a file is successfully parsed, switch to the editor tab and show the content.
@@ -39,23 +52,24 @@ function FileUploadCard({
     setMode(newMode);
   }
 
-  function handleFile(f: File | null) {
+  async function handleFile(f: File | null) {
+    pendingFile.current = f;
     setFile(f);
     setContent(null);
     setError(null);
     if (!f) return;
-    const reader = new FileReader();
-    reader.onload = (e) => {
-      try {
-        setContent(JSON.parse(e.target!.result as string));
-      } catch {
-        setError(`"${f.name}" is not valid JSON.`);
-      }
-    };
-    reader.readAsText(f);
+    try {
+      const parsed = await fileHandlerFor(f).handleFile(f);
+      if (pendingFile.current !== f) return;
+      setContent(parsed);
+    } catch (error) {
+      if (pendingFile.current !== f) return;
+      setError(error instanceof Error ? error.message : String(error));
+    }
   }
 
   function handleText(text: string) {
+    pendingFile.current = null;
     setFile(null);
     setError(null);
     if (!text.trim()) {

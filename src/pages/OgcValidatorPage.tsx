@@ -138,12 +138,12 @@ export default function OgcValidatorPage() {
         <FileUploadCard
           key={editorKey}
           label=""
-          hint="The file to validate"
+          hint="A JSON file, or a zipped Zarr store (.zip)"
           icon="📄"
           content={content}
           setContent={setContent}
           setError={setParseError}
-          accept=".json,application/json"
+          accept=".json,application/json,.zip,application/zip"
         />
       </div>
 
