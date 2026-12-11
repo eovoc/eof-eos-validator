@@ -13,6 +13,37 @@ import {loadSchema} from "../utils/schemaUtil";
 // reads it in a state (see below), because assigning a module variable does not re-render.
 const defaultSchemaUrlReady: Promise<string> = loadSchema().then(toJsonDataUrl);
 
+
+function Documentation({dqcSchemaUrl, mdjSchemaUrl,defaultSchemaUrl, customSchemaUrl}: {dqcSchemaUrl: string,mdjSchemaUrl: string, defaultSchemaUrl: string | null, customSchemaUrl: string | null }){
+
+  return(
+      <>
+        <h2>References</h2>
+        <ul>
+          <li>
+            <a href="https://eof-eos.io.esa.int/eopf-eos/data-model/6-metadata.html" target="_blank" rel="noreferrer">EO Metadata</a>
+          </li>
+          <li>
+            <a href="https://emc.spacebel.be/eof-eos/thesaurus/en/" target="_blank" rel="noreferrer">EOF-EOS Thesaurus</a>
+          </li>
+          {defaultSchemaUrl && <li>EOPF-EOS Metadata Schema (default)
+            [ <a href={defaultSchemaUrl} download="eof-eos-schema.json">Download</a> | <a href="https://eovoc.github.io/schema-viewer?schema=https%3A%2F%2Feovoc.github.io%2Feof-eos-validator%2Fschemas%2Feof-eos-schema-strict.json" target="_blank" rel="noreferrer">Viewer</a> ]
+          </li>}
+          {customSchemaUrl && <li>EOPF-EOS Metadata Schema (custom)
+            [ <a href={customSchemaUrl} download="eof-eos-schema-customized.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+customSchemaUrl} target="_blank" rel="noreferrer">Viewer</a> ]
+          </li>}
+          <li>
+            ISO 19115-4 Data Quality Metadata Schema (dqc.json) [ <a href={dqcSchemaUrl} download="dqc.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+encodeURI(dqcSchemaUrl)} target="_blank" rel="noreferrer">Viewer</a> ]
+          </li>
+          <li>
+            ISO 19115-4 Resource Lineage Metadata Schema (mdj.json) [ <a href={mdjSchemaUrl} download="mdj.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+encodeURI(mdjSchemaUrl)} target="_blank" rel="noreferrer">Viewer</a> ]
+          </li>
+        </ul>
+        <br/>
+     </>
+  );
+}
+
 export default function OgcValidatorPage() {
   const { content, setContent } = useContext(JsonFileContext)!;
   const { settings } = useContext(SettingsFileContext)!;
@@ -55,34 +86,6 @@ export default function OgcValidatorPage() {
       setCustomSchemaUrl(null);
     };
   }, [settings]);
-
-  // Rebuilt only when a schema URL changes (they are the only variable parts).
-  const documentation = useMemo(() =>
-      <>
-        <h2>References</h2>
-        <ul>
-          <li>
-            <a href="https://eof-eos.io.esa.int/eopf-eos/data-model/6-metadata.html" target="_blank" rel="noreferrer">EO Metadata</a>
-          </li>
-          <li>
-            <a href="https://emc.spacebel.be/eof-eos/thesaurus/en/" target="_blank" rel="noreferrer">EOF-EOS Thesaurus</a>
-          </li>
-          {defaultSchemaUrl && <li>EOPF-EOS Metadata Schema (default)
-            [ <a href={defaultSchemaUrl} download="eof-eos-schema.json">Download</a> | <a href="https://eovoc.github.io/schema-viewer?schema=https%3A%2F%2Feovoc.github.io%2Feof-eos-validator%2Fschemas%2Feof-eos-schema-strict.json" target="_blank" rel="noreferrer">Viewer</a> ]
-          </li>}
-          {customSchemaUrl && <li>EOPF-EOS Metadata Schema (custom)
-            [ <a href={customSchemaUrl} download="eof-eos-schema-customized.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+customSchemaUrl} target="_blank" rel="noreferrer">Viewer</a> ]
-          </li>}
-          <li>
-            ISO 19115-4 Data Quality Metadata Schema (dqc.json) [ <a href={dqcSchemaUrl} download="dqc.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+encodeURI(dqcSchemaUrl)} target="_blank" rel="noreferrer">Viewer</a> ]
-          </li>
-          <li>
-            ISO 19115-4 Resource Lineage Metadata Schema (mdj.json) [ <a href={mdjSchemaUrl} download="mdj.json">Download</a> | <a href={"https://eovoc.github.io/schema-viewer/#schema="+encodeURI(mdjSchemaUrl)} target="_blank" rel="noreferrer">Viewer</a> ]
-          </li>
-        </ul>
-        <br/>
-      </>,
-    [customSchemaUrl,defaultSchemaUrl,dqcSchemaUrl,mdjSchemaUrl]);
 
   const ready = content !== null && !parseError;
   let navigate = useNavigate();
@@ -165,9 +168,10 @@ export default function OgcValidatorPage() {
               </>
       )}
 
-      <div>
-        {documentation}
-      </div>
+      <Documentation dqcSchemaUrl={dqcSchemaUrl}
+                     mdjSchemaUrl={mdjSchemaUrl}
+                     defaultSchemaUrl={defaultSchemaUrl}
+                     customSchemaUrl={customSchemaUrl}/>
     </>
   );
 }
