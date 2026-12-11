@@ -10,7 +10,7 @@ export class ZarrFileHandler implements FileHandler {
      * Rejects with a user-facing message if the file is not a zip, has no root zarr.json,
      * or the zarr.json is not valid JSON.
      */
-    async handleFile(f: File): Promise<unknown> {
+    async handleFile(f: File): Promise<JSON> {
         let zip: JSZip;
         try {
             zip = await JSZip.loadAsync(f);

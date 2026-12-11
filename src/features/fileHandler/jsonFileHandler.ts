@@ -6,7 +6,7 @@ export class JsonFileHandler implements FileHandler {
      * Reads a JSON file and returns its parsed content.
      * Rejects with a user-facing message if the file cannot be read or is not valid JSON.
      */
-    async handleFile(f: File): Promise<unknown> {
+    async handleFile(f: File): Promise<JSON> {
         const text = await readAsText(f);
         try {
             return JSON.parse(text);
