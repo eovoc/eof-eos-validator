@@ -1,4 +1,4 @@
-import {FileHandler} from "../../types/FileHandler";
+import {FileHandler} from "../types/FileHandler";
 
 export class JsonFileHandler implements FileHandler {
 

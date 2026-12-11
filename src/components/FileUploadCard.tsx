@@ -1,16 +1,13 @@
 import { useState, useEffect, useRef } from "react";
 import Editor from "@monaco-editor/react";
 import { prettyPrint } from "../utils/jsonUtil";
-import { JsonFileHandler } from "../features/fileHandler/jsonFileHandler";
-import { ZarrFileHandler } from "../features/fileHandler/zarrFileHandler";
+import { JsonFileHandler } from "../features/jsonFileHandler";
 import { FileHandler } from "../types/FileHandler";
 
 const jsonFileHandler = new JsonFileHandler();
-const zarrFileHandler = new ZarrFileHandler();
 
-// A .zip file is a zipped Zarr store; any other file is read as JSON.
 function fileHandlerFor(f: File): FileHandler {
-  return f.name.toLowerCase().endsWith(".zip") ? zarrFileHandler : jsonFileHandler;
+  return jsonFileHandler;
 }
 
 function FileUploadCard({
