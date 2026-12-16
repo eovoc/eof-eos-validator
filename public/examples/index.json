@@ -6,5 +6,9 @@
   {
     "file": "Example-Minimum-Valid.json",
     "label": "Minimum Valid Example"
+  },
+  {
+    "file": "Example-Zarr.json",
+    "label": "Zarr Valid Example"
   }
 ]

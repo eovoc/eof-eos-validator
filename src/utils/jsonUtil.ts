@@ -15,8 +15,10 @@ export async function fetchJson(url: string): Promise<unknown> {
 // first: btoa only accepts Latin-1 characters. Base64 also keeps the URL free of the
 // characters that would break a markdown link, such as ")" or spaces.
 export function toJsonDataUrl(value: unknown): string {
-    const bytes = new TextEncoder().encode(JSON.stringify(value, null, 2));
+    const bytes = new TextEncoder().encode(prettyPrint(value));
     let binary = "";
+
+    //Building it one byte at a time avoids String.fromCharCode(...bytes), which can overflow the call stack's argument limit on large schemas.
     bytes.forEach((byte) => {
         binary += String.fromCharCode(byte);
     });

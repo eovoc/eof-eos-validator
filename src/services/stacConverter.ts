@@ -1,4 +1,5 @@
 import {getConfig} from "../config";
+import {prettyPrint} from "../utils/jsonUtil";
 
 
 export interface ConversionResult {
@@ -24,7 +25,7 @@ export async function convert(data: unknown): Promise<ConversionResult> {
         const text = await res.text();
         let pretty: string;
         try {
-            pretty = JSON.stringify(JSON.parse(text), null, 2);
+            pretty = prettyPrint(JSON.parse(text));
         } catch {
             pretty = text;
         }

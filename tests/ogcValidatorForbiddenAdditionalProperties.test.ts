@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import validExample from "./__fixtures__/ogc/valid-eof-eos-example.json";
+import {OgcValidator} from "../src/features/ogcValidator";
 
 // ogcValidator fetches its schemas (eof-eos-schema.json, plus the referenced
 // mdj.json/dqc.json) from `${PUBLIC_URL}/schemas/...` at module load time, the
@@ -23,11 +24,12 @@ function fileFetch(publicDir: string) {
   };
 }
 
-let ogcValidator: typeof import("../src/features/ogcValidator")["ogcValidator"];
+let ogcValidator: OgcValidator;
 
 beforeAll(async () => {
   (global as any).fetch = fileFetch(path.join(__dirname, "..", "public"));
-  ({ ogcValidator } = await import("../src/features/ogcValidator"));
+  const { OgcValidator } = await import("../src/features/ogcValidator");
+  ogcValidator = new OgcValidator();
 });
 
 describe("ogcValidator tests for additional properties", () => {
@@ -37,7 +39,7 @@ describe("ogcValidator tests for additional properties", () => {
     const modifiedExample = JSON.parse(JSON.stringify(validExample));
     modifiedExample.properties.acquisitionInformation[0].platform.newProperty = "new value";
 
-    const result = await ogcValidator(modifiedExample);
+    const result = await ogcValidator.validate(modifiedExample);
 
     //newProperty should be forbidden.
     expect(result.valid).toBe(false);
@@ -53,7 +55,7 @@ describe("ogcValidator tests for additional properties", () => {
     const modifiedExample = JSON.parse(JSON.stringify(validExample));
     modifiedExample.properties.acquisitionInformation[0].instrument.newProperty = "new value";
 
-    const result = await ogcValidator(modifiedExample);
+    const result = await ogcValidator.validate(modifiedExample);
 
     //newProperty should be forbidden.
     expect(result.valid).toBe(false);
@@ -69,7 +71,7 @@ describe("ogcValidator tests for additional properties", () => {
     const modifiedExample = JSON.parse(JSON.stringify(validExample));
     modifiedExample.properties.acquisitionInformation[0].acquisitionParameters[0].acquisitionAngles.newProperty = "new value";
 
-    const result = await ogcValidator(modifiedExample);
+    const result = await ogcValidator.validate(modifiedExample);
 
     //newProperty should be forbidden.
     expect(result.valid).toBe(false);
@@ -86,7 +88,7 @@ describe("ogcValidator tests for additional properties", () => {
     const modifiedExample = JSON.parse(JSON.stringify(validExample));
     modifiedExample.properties.acquisitionInformation[0].acquisitionParameters[0].wavelengths[0].newProperty = "new value";
 
-    const result = await ogcValidator(modifiedExample);
+    const result = await ogcValidator.validate(modifiedExample);
 
     //newProperty should be forbidden.
     expect(result.valid).toBe(false);
@@ -102,7 +104,7 @@ describe("ogcValidator tests for additional properties", () => {
     const modifiedExample = JSON.parse(JSON.stringify(validExample));
     modifiedExample.properties.links.measurements[0].newProperty = "new value";
 
-    const result = await ogcValidator(modifiedExample);
+    const result = await ogcValidator.validate(modifiedExample);
 
     //properties.newProperty should be allowed.
     expect(result.valid).toBe(false);

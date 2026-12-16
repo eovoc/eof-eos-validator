@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import schema from "../public/schemas/eof-eos-schema.json";
 import baseFixture from "./__fixtures__/ogc/valid-eof-eos-thesaurus-example.json";
+import type {OgcValidator} from "../src/features/ogcValidator";
 
 // Same real-schema, no-mocking setup as ogcValidator.test.ts: fetch() is
 // pointed at the on-disk public/ folder so ogcValidator loads the genuine
@@ -21,7 +22,9 @@ function fileFetch(publicDir: string) {
   };
 }
 
-let ogcValidator: typeof import("../src/features/ogcValidator")["ogcValidator"];
+// Instantiated in beforeAll: ogcSchemaLoader fetches schemas at import time,
+// so the module must only be loaded once the fetch mock is installed.
+let ogcValidator: OgcValidator;
 
 // Run in 'normal' mode: allow unevaluated properties
 // would fire when a single enum field is swapped in isolation, and are out of
@@ -37,7 +40,8 @@ function withNormalMode(fetchImpl: ReturnType<typeof fileFetch>) {
 
 beforeAll(async () => {
   (global as any).fetch = withNormalMode(fileFetch(path.join(__dirname, "..", "public")));
-  ({ ogcValidator } = await import("../src/features/ogcValidator"));
+  const { OgcValidator } = await import("../src/features/ogcValidator");
+  ogcValidator = new OgcValidator();
 });
 
 const thesaurus = schema.definitions.thesaurus as Record<string, { enum: string[] }>;
@@ -93,7 +97,7 @@ const VALID_VALUE_CASES = ENUM_FIELDS.flatMap((field) =>
 
 describe("ogcValidator enforces thesaurus enum constraints (real EOF-EOS schema, no mocking)", () => {
   it("accepts the fully populated baseline fixture as-is", async () => {
-    const result = await ogcValidator(cloneFixture());
+    const result = await ogcValidator.validate(cloneFixture());
 
     expect(result.results[0].errors!.length).toBe(0);
     expect(result.valid).toBe(true);
@@ -105,7 +109,7 @@ describe("ogcValidator enforces thesaurus enum constraints (real EOF-EOS schema,
     const doc = cloneFixture();
     setAtPath(doc, fieldPath, INVALID_VALUE);
 
-    const result = await ogcValidator(doc);
+    const result = await ogcValidator.validate(doc);
 
     expect(result.valid).toBe(false);
     expect(
@@ -119,7 +123,7 @@ describe("ogcValidator enforces thesaurus enum constraints (real EOF-EOS schema,
     const doc = cloneFixture();
     setAtPath(doc, fieldPath, value);
 
-    const result = await ogcValidator(doc);
+    const result = await ogcValidator.validate(doc);
     //remove errors related to additional rules
     let errors = result.results[0].errors?.filter((e) => !e.schemaPath.startsWith("#/definitions/additional-rules/"));
 

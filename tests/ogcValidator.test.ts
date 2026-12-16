@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import validExample from "./__fixtures__/ogc/valid-eof-eos-example.json";
 import invalidExample from "./__fixtures__/ogc/invalid-eof-eos-example.json";
+import {OgcValidator} from "../src/features/ogcValidator";
 
 // ogcValidator fetches its schemas (eof-eos-schema.json, plus the referenced
 // mdj.json/dqc.json) from `${PUBLIC_URL}/schemas/...` at module load time, the
@@ -24,23 +25,24 @@ function fileFetch(publicDir: string) {
   };
 }
 
-let ogcValidator: typeof import("../src/features/ogcValidator")["ogcValidator"];
+let ogcValidator: OgcValidator;
 
 beforeAll(async () => {
   (global as any).fetch = fileFetch(path.join(__dirname, "..", "public"));
-  ({ ogcValidator } = await import("../src/features/ogcValidator"));
+  const { OgcValidator } = await import("../src/features/ogcValidator");
+  ogcValidator = new OgcValidator();
 });
 
 describe("ogcValidator (real EOF-EOS schema, no mocking)", () => {
   it("validates a real EOF-EOS example as valid", async () => {
-    const result = await ogcValidator(validExample);
+    const result = await ogcValidator.validate(validExample);
 
     expect(result.valid).toBe(true);
     expect(result.results[0].errors!.length).toBe(0);
   });
 
   it("flags an example missing a required field (id) as invalid", async () => {
-    const result = await ogcValidator(invalidExample);
+    const result = await ogcValidator.validate(invalidExample);
 
     expect(result.valid).toBe(false);
     expect(result.results[0].errors?.some((e) => e.params?.missingProperty === "id")).toBe(true);

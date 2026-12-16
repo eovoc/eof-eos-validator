@@ -1,6 +1,7 @@
 import {useContext, useEffect, useMemo, useState} from "react";
 import { useNavigate } from "react-router";
-import { buildCustomSchema, ogcValidator } from "../features/ogcValidator";
+import { buildCustomSchema, OgcValidator } from "../features/ogcValidator";
+import { ZarrValidator} from "../features/zarrValidator";
 import FileUploadCard from "../components/FileUploadCard";
 import {ValidationReport} from "../types/ValidationResult";
 import {JsonFileContext, SettingsFileContext} from "../App";
@@ -8,6 +9,7 @@ import ValidationReportPanel from "../components/ValidationReportPanel";
 import ExampleSelector from "../components/ExampleSelector";
 import {toJsonDataUrl} from "../utils/jsonUtil";
 import {loadSchema} from "../utils/schemaUtil";
+import {isZarrData} from "../utils/zarrUtil";
 
 // data: URL of the default schema. Loaded once for the whole application: the page
 // reads it in a state (see below), because assigning a module variable does not re-render.
@@ -90,6 +92,9 @@ export default function OgcValidatorPage() {
   const ready = content !== null && !parseError;
   let navigate = useNavigate();
 
+  const zarrValidator = new ZarrValidator();
+  const ogcValidator = new OgcValidator();
+
   //Reset validation result when content has changed.
   useEffect(() => {
     setResult(null);
@@ -109,7 +114,11 @@ export default function OgcValidatorPage() {
     setRuntimeError(null);
     console.log("[validator] starting validation");
     try {
-      const result = await ogcValidator(content, settings?.requiredProperties ?? []);
+
+      const isZarrContent = isZarrData(content);
+      const result = isZarrContent
+          ? await zarrValidator.validate(content, settings?.requiredProperties ?? [])
+          : await ogcValidator.validate(content, settings?.requiredProperties ?? []);
       console.log("[validator] done", result);
       setResult(result);
 
@@ -128,17 +137,16 @@ export default function OgcValidatorPage() {
             <div className="toolbar-settings">{settings?.name} {settings?.version}</div>
         </div>
 
-
       <div className="upload-grid">
         <FileUploadCard
           key={editorKey}
           label=""
-          hint="The file to validate"
+          hint="A JSON file, or a zipped Zarr store (.zip)"
           icon="📄"
           content={content}
           setContent={setContent}
           setError={setParseError}
-          accept=".json,application/json"
+          accept=".json,application/json,.zip,application/zip"
         />
       </div>
 

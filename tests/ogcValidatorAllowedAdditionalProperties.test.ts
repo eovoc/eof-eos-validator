@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import validExample from "./__fixtures__/ogc/valid-eof-eos-example.json";
+import {OgcValidator} from "../src/features/ogcValidator";
 
 // ogcValidator fetches its schemas (eof-eos-schema.json, plus the referenced
 // mdj.json/dqc.json) from `${PUBLIC_URL}/schemas/...` at module load time, the
@@ -36,11 +37,12 @@ function withNormalMode(fetchImpl: ReturnType<typeof fileFetch>) {
 }
 
 
-let ogcValidator: typeof import("../src/features/ogcValidator")["ogcValidator"];
+let ogcValidator: OgcValidator;
 
 beforeAll(async () => {
   (global as any).fetch = withNormalMode(fileFetch(path.join(__dirname, "..", "public")));
-  ({ ogcValidator } = await import("../src/features/ogcValidator"));
+  const { OgcValidator } = await import("../src/features/ogcValidator");
+  ogcValidator = new OgcValidator();
 });
 
 describe("ogcValidator tests for additional properties", () => {
@@ -50,7 +52,7 @@ describe("ogcValidator tests for additional properties", () => {
     const modifiedExample = JSON.parse(JSON.stringify(validExample));
     modifiedExample.properties.newProperty = modifiedExample.properties.status;
 
-    const result = await ogcValidator(modifiedExample);
+    const result = await ogcValidator.validate(modifiedExample);
 
     //properties.newProperty should be allowed.
     console.log(result);
@@ -62,7 +64,7 @@ describe("ogcValidator tests for additional properties", () => {
     const modifiedExample = JSON.parse(JSON.stringify(validExample));
     modifiedExample.properties.productInformation.newProperty = "new value";
 
-    const result = await ogcValidator(modifiedExample);
+    const result = await ogcValidator.validate(modifiedExample);
 
     //properties.newProperty should be allowed.
     expect(result.valid).toBe(true);
@@ -73,7 +75,7 @@ describe("ogcValidator tests for additional properties", () => {
     const modifiedExample = JSON.parse(JSON.stringify(validExample));
     modifiedExample.properties.links.newProperty = "new value";
 
-    const result = await ogcValidator(modifiedExample);
+    const result = await ogcValidator.validate(modifiedExample);
 
     //properties.newProperty should be allowed.
     expect(result.valid).toBe(true);
@@ -84,7 +86,7 @@ describe("ogcValidator tests for additional properties", () => {
     const modifiedExample = JSON.parse(JSON.stringify(validExample));
     modifiedExample.properties.acquisitionInformation[0].newProperty = "new value";
 
-    const result = await ogcValidator(modifiedExample);
+    const result = await ogcValidator.validate(modifiedExample);
 
     //properties.newProperty should be allowed.
     expect(result.valid).toBe(true);
@@ -95,7 +97,7 @@ describe("ogcValidator tests for additional properties", () => {
     const modifiedExample = JSON.parse(JSON.stringify(validExample));
     modifiedExample.properties.acquisitionInformation[0].acquisitionParameters[0].newProperty = "new value";
 
-    const result = await ogcValidator(modifiedExample);
+    const result = await ogcValidator.validate(modifiedExample);
 
     //properties.newProperty should be allowsed.
     expect(result.valid).toBe(true);
