@@ -150,6 +150,22 @@
           "href": "/preview/overviews/WV1_OPER_L2ASTB_PAN_20100527T231608_N13-756_W100-000_0001.PNG",
           "type": "image/png",
           "title": "Product browse",
+          "category": "THUMBNAIL"
+        }
+      ],
+      "quality": [
+        {
+          "href": "/quality/report/WV1_OPER_L2ASTB_PAN_20100527T231608_N13-756_W100-000_0001.json",
+          "type": "application/json",
+          "title": "Quality Report",
+          "category": "QUALITY"
+        }
+      ],
+      "conditions": [
+        {
+          "href": "/quality/report/WV1_OPER_L2ASTB_PAN_20100527T231608_N13-756_W100-000_0001.json",
+          "type": "application/json",
+          "title": "Quality Report",
           "category": "OVERVIEW"
         }
       ]
