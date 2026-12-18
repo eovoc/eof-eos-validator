@@ -139,7 +139,7 @@
     "links": {
       "measurements": [
         {
-          "href": "/measurements/<native_product>",
+          "href": "/quality/report/WV1_OPER_L2ASTB_PAN_20100527T231608_N13-756_W100-000_0001.nc",
           "type": "application/vnd.hdfgroup.hdf5",
           "title": "Native File",
           "category": "DATA"
@@ -163,10 +163,10 @@
       ],
       "conditions": [
         {
-          "href": "/quality/report/WV1_OPER_L2ASTB_PAN_20100527T231608_N13-756_W100-000_0001.json",
-          "type": "application/json",
-          "title": "Quality Report",
-          "category": "OVERVIEW"
+          "href": "/quality/report/MASK-WV1_OPER_L2ASTB_PAN_20100527T231608_N13-756_W100-000_0001.nc",
+          "type": "application/vnd.hdfgroup.hdf5",
+          "title": "Cloud Mask",
+          "category": "DATA"
         }
       ]
     }
