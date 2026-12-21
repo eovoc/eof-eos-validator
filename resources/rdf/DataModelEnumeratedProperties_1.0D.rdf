@@ -11,11 +11,12 @@
 	xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
 	xmlns:qb="http://purl.org/linked-data/cube#"
 	xmlns:dct="http://purl.org/dc/terms/"
-	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
 	xmlns:doap="http://usefulinc.com/ns/doap#"
 	xmlns:sh="http://www.w3.org/ns/shacl#"
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
 	xmlns:dcat="http://www.w3.org/ns/dcat#"
 	xmlns:euvoc="http://publications.europa.eu/ontology/euvoc#"
+	xmlns:shui="http://www.w3.org/ns/shacl-ui#"
 	xmlns:prov="http://www.w3.org/ns/prov#"
 	xmlns:foaf="http://xmlns.com/foaf/0.1/"
 	xmlns:base="https://earth.esa.int/concept/"
@@ -25,99 +26,99 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/acquisitionstation">
 	<dct:title xml:lang="en">Acquisition Station Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
+	<dct:description>None</dct:description>
 	<rdfs:seeAlso rdf:resource="https://esoc.esa.int/explore-our-ground-stations"/>
-	<skos:changeNote xml:lang="en">2026/06/04 - Initial version</skos:changeNote>
+	<skos:changeNote>2026/06/04 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/13daee19-3510-4616-85c8-c71b246e4638">
-	<skos:prefLabel xml:lang="en">ASF</skos:prefLabel>
-	<skos:definition xml:lang="en">Fairbanks (Alaska)</skos:definition>
+	<skos:prefLabel>ASF</skos:prefLabel>
+	<skos:definition>Fairbanks (Alaska)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/44c9fd9f-78c9-4c95-acc3-f250c17de96f">
-	<skos:prefLabel xml:lang="en">BSK</skos:prefLabel>
-	<skos:definition xml:lang="en">Bishkek (Kirghizistan)</skos:definition>
+	<skos:prefLabel>BSK</skos:prefLabel>
+	<skos:definition>Bishkek (Kirghizistan)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/8dff2427-2a14-4528-b958-7779cba52f4f">
-	<skos:prefLabel xml:lang="en">FUI</skos:prefLabel>
-	<skos:definition xml:lang="en">Fucino (Italy)</skos:definition>
+	<skos:prefLabel>FUI</skos:prefLabel>
+	<skos:definition>Fucino (Italy)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/fb3d7b64-38af-416c-817c-8c183c2ed571">
-	<skos:prefLabel xml:lang="en">HAJ</skos:prefLabel>
-	<skos:definition xml:lang="en">Hatoyama (Japan)</skos:definition>
+	<skos:prefLabel>HAJ</skos:prefLabel>
+	<skos:definition>Hatoyama (Japan)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/1745a7f7-15f0-4e97-b3ff-98ae98c000ff">
-	<skos:prefLabel xml:lang="en">KRU</skos:prefLabel>
-	<skos:definition xml:lang="en">Kourou (French Guyana)</skos:definition>
+	<skos:prefLabel>KRU</skos:prefLabel>
+	<skos:definition>Kourou (French Guyana)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/ef6d27b5-8a3b-49ed-81e7-4e382fdb3b74">
-	<skos:prefLabel xml:lang="en">KSE</skos:prefLabel>
-	<skos:definition xml:lang="en">Kiruna (ESRANGE - Sweden)</skos:definition>
+	<skos:prefLabel>KSE</skos:prefLabel>
+	<skos:definition>Kiruna (ESRANGE - Sweden)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/dbdbf21e-5306-4034-b7a0-6610582c45e2">
-	<skos:prefLabel xml:lang="en">KSS</skos:prefLabel>
-	<skos:definition xml:lang="en">Kiruna (ESTRACK - Sweden)</skos:definition>
+	<skos:prefLabel>KSS</skos:prefLabel>
+	<skos:definition>Kiruna (ESTRACK - Sweden)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/7adedd16-30f5-4eb3-ba65-c661e56cd27f">
-	<skos:prefLabel xml:lang="en">LBG</skos:prefLabel>
-	<skos:definition xml:lang="en">Libreville (Gabon)</skos:definition>
+	<skos:prefLabel>LBG</skos:prefLabel>
+	<skos:definition>Libreville (Gabon)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/507f6ffe-3af6-44d0-8764-348fe0f57793">
-	<skos:prefLabel xml:lang="en">MLD</skos:prefLabel>
-	<skos:definition xml:lang="en">Malindi (Kenya)</skos:definition>
+	<skos:prefLabel>MLD</skos:prefLabel>
+	<skos:definition>Malindi (Kenya)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/4e2b71af-6d8a-49f6-b6d4-bdfa854683ff">
-	<skos:prefLabel xml:lang="en">MPS</skos:prefLabel>
-	<skos:definition xml:lang="en">Maspalomas (Gran Canaria - Spain)</skos:definition>
+	<skos:prefLabel>MPS</skos:prefLabel>
+	<skos:definition>Maspalomas (Gran Canaria - Spain)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3d8b1715-a6b6-42c1-bf57-5c5653cd0096">
-	<skos:prefLabel xml:lang="en">MTI</skos:prefLabel>
-	<skos:definition xml:lang="en">Matera (Italy)</skos:definition>
+	<skos:prefLabel>MTI</skos:prefLabel>
+	<skos:definition>Matera (Italy)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/7f3d6c42-df43-47d5-93e1-fa2264434ef5">
-	<skos:prefLabel xml:lang="en">NSG</skos:prefLabel>
-	<skos:definition xml:lang="en">Neustrelitz (Germany)</skos:definition>
+	<skos:prefLabel>NSG</skos:prefLabel>
+	<skos:definition>Neustrelitz (Germany)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/be3ae43e-d921-4853-b9ee-3983dfedae09">
-	<skos:prefLabel xml:lang="en">OHG</skos:prefLabel>
-	<skos:definition xml:lang="en">GARS O'Higgins (Antarctic)</skos:definition>
+	<skos:prefLabel>OHG</skos:prefLabel>
+	<skos:definition>GARS O'Higgins (Antarctic)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/a5fe7ba6-364e-4a79-a4dd-6e64d8d9b9d2">
-	<skos:prefLabel xml:lang="en">RED</skos:prefLabel>
-	<skos:definition xml:lang="en">Redu (Belgium)</skos:definition>
+	<skos:prefLabel>RED</skos:prefLabel>
+	<skos:definition>Redu (Belgium)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/b67a8a88-9594-4ea1-8522-798a43874984">
-	<skos:prefLabel xml:lang="en">SGS</skos:prefLabel>
-	<skos:definition xml:lang="en">Svalbard (Norway)</skos:definition>
+	<skos:prefLabel>SGS</skos:prefLabel>
+	<skos:definition>Svalbard (Norway)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/8497e101-188f-45d8-8336-1adf936912a6">
-	<skos:prefLabel xml:lang="en">TRA</skos:prefLabel>
-	<skos:definition xml:lang="en">Troll (Antarctica)</skos:definition>
+	<skos:prefLabel>TRA</skos:prefLabel>
+	<skos:definition>Troll (Antarctica)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/17ef50db-f935-4bb9-8ac9-5647b0871c17">
-	<skos:prefLabel xml:lang="en">TRS</skos:prefLabel>
-	<skos:definition xml:lang="en">Tromsoe (Norway)</skos:definition>
+	<skos:prefLabel>TRS</skos:prefLabel>
+	<skos:definition>Tromsoe (Norway)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/d8a0f35c-5a01-4809-b9ae-aeb062697028">
-	<skos:prefLabel xml:lang="en">TSJ</skos:prefLabel>
-	<skos:definition xml:lang="en">Tsukuba (Japan)</skos:definition>
+	<skos:prefLabel>TSJ</skos:prefLabel>
+	<skos:definition>Tsukuba (Japan)</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/13daee19-3510-4616-85c8-c71b246e4638">
@@ -411,20 +412,20 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/acquisitiontype">
 	<dct:title xml:lang="en">Acquisition Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/04 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/04 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/2ff41d20-a8c7-4f25-bab2-cbf575aab80e">
-	<skos:prefLabel xml:lang="en">NOMINAL</skos:prefLabel>
+	<skos:prefLabel>NOMINAL</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/592903dc-fb84-4ca9-992d-035c4f8d27cf">
-	<skos:prefLabel xml:lang="en">CALIBRATION</skos:prefLabel>
+	<skos:prefLabel>CALIBRATION</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/4b73b555-c810-4e53-96fe-f22f0e17fb07">
-	<skos:prefLabel xml:lang="en">OTHER</skos:prefLabel>
+	<skos:prefLabel>OTHER</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/2ff41d20-a8c7-4f25-bab2-cbf575aab80e">
@@ -478,12 +479,12 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/acquisitionsubtype">
 	<dct:title xml:lang="en">Acquisition Subtypes</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/22 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/22 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/ed0b2858-16ea-448f-ab92-0d145e02c7e1">
-	<skos:prefLabel xml:lang="en">TBD</skos:prefLabel>
+	<skos:prefLabel>TBD</skos:prefLabel>
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
 	<skos:inScheme rdf:resource="https://earth.esa.int/concepts/concept_scheme/acquisitionsubtype"/>
 </rdf:Description>
@@ -499,16 +500,16 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/antennalookdirection">
 	<dct:title xml:lang="en">Antenna Look Direction Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/04 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/04 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/26d551cb-647e-43f5-ba08-29950f8a57a7">
-	<skos:prefLabel xml:lang="en">LEFT</skos:prefLabel>
+	<skos:prefLabel>LEFT</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/32172192-e82e-46be-80d7-acd69ce5d9fd">
-	<skos:prefLabel xml:lang="en">RIGHT</skos:prefLabel>
+	<skos:prefLabel>RIGHT</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/26d551cb-647e-43f5-ba08-29950f8a57a7">
@@ -546,24 +547,24 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/category">
 	<dct:title xml:lang="en">Category Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/12 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/12 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/1c52bb25-106c-41f4-a0ea-0e8c218b0b83">
-	<skos:prefLabel xml:lang="en">THUMBNAIL</skos:prefLabel>
+	<skos:prefLabel>THUMBNAIL</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/ca401c00-bee9-47e1-ba23-1523756f593d">
-	<skos:prefLabel xml:lang="en">OVERVIEW</skos:prefLabel>
+	<skos:prefLabel>OVERVIEW</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/d1cecf82-cf48-4862-9f80-142f0edd5f47">
-	<skos:prefLabel xml:lang="en">QUALITY</skos:prefLabel>
+	<skos:prefLabel>QUALITY</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/c1c6c0c6-0aab-4385-abe2-c09b370f11b6">
-	<skos:prefLabel xml:lang="en">DATA</skos:prefLabel>
+	<skos:prefLabel>DATA</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/1c52bb25-106c-41f4-a0ea-0e8c218b0b83">
@@ -634,35 +635,35 @@
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/geometrytype">
 	<dct:title xml:lang="en">Geometry Types</dct:title>
 	<rdfs:seeAlso rdf:resource="https://datatracker.ietf.org/doc/html/rfc7946"/>
-	<skos:changeNote xml:lang="en">2026/06/22 - Initial version</skos:changeNote>
+	<skos:changeNote>2026/06/22 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/6deb5a64-05bf-4be1-b8ef-0a87e42edd05">
-	<skos:prefLabel xml:lang="en">Point</skos:prefLabel>
+	<skos:prefLabel>Point</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/fd920262-770a-488b-b6ab-80015ed5e73a">
-	<skos:prefLabel xml:lang="en">MultiPoint</skos:prefLabel>
+	<skos:prefLabel>MultiPoint</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/6fdc0152-efcc-445b-ba0c-8d1a84748f83">
-	<skos:prefLabel xml:lang="en">LineString</skos:prefLabel>
+	<skos:prefLabel>LineString</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/4842ae8b-cf80-44c0-a94a-9eb75e8835ad">
-	<skos:prefLabel xml:lang="en">MultiLineString</skos:prefLabel>
+	<skos:prefLabel>MultiLineString</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/c8aa93ec-a2fa-427f-ab15-6ce1c96bad89">
-	<skos:prefLabel xml:lang="en">Polygon</skos:prefLabel>
+	<skos:prefLabel>Polygon</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/84491309-fe9b-40a7-a8e9-d3214cb57ed6">
-	<skos:prefLabel xml:lang="en">MultiPolygon</skos:prefLabel>
+	<skos:prefLabel>MultiPolygon</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/32268655-d086-40f1-b1a1-60b29d946b3a">
-	<skos:prefLabel xml:lang="en">GeometryCollection</skos:prefLabel>
+	<skos:prefLabel>GeometryCollection</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/6deb5a64-05bf-4be1-b8ef-0a87e42edd05">
@@ -780,147 +781,147 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/linktype">
 	<dct:title xml:lang="en">Link Types</dct:title>
-	<dct:description xml:lang="en">Media types as per IANA https://www.iana.org/assignments/media-types</dct:description>
-	<skos:changeNote xml:lang="en">2026/07/31 - Initial version</skos:changeNote>
+	<dct:description>Media types as per IANA https://www.iana.org/assignments/media-types</dct:description>
+	<skos:changeNote>2026/07/31 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3ef15480-4afa-45bf-9010-a32f855d20ff">
-	<skos:prefLabel xml:lang="en">image/png</skos:prefLabel>
-	<skos:definition xml:lang="en">Portable Network Graphic</skos:definition>
-	<skos:altLabel xml:lang="en">PNG</skos:altLabel>
+	<skos:prefLabel>image/png</skos:prefLabel>
+	<skos:definition>Portable Network Graphic</skos:definition>
+	<skos:altLabel>PNG</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/131c1f06-d827-4b0f-b2cf-d0585f221be1"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/cda605b4-cd7c-47ed-a0e2-2360ad64c324">
-	<skos:prefLabel xml:lang="en">image/jpeg</skos:prefLabel>
-	<skos:definition xml:lang="en">Joint Photographic Experts Group</skos:definition>
-	<skos:altLabel xml:lang="en">JPEG</skos:altLabel>
+	<skos:prefLabel>image/jpeg</skos:prefLabel>
+	<skos:definition>Joint Photographic Experts Group</skos:definition>
+	<skos:altLabel>JPEG</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/7443bb2d-1dbb-44d1-bd29-0241d30fbc57"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/c12e1264-dcb3-4fd1-b8f5-13fc9a2eb509">
-	<skos:prefLabel xml:lang="en">image/tiff; application=geotiff; profile=cloud-optimized</skos:prefLabel>
-	<skos:definition xml:lang="en">Cloud Optimized GeoTIFF</skos:definition>
-	<skos:altLabel xml:lang="en">COG</skos:altLabel>
+	<skos:prefLabel>image/tiff; application=geotiff; profile=cloud-optimized</skos:prefLabel>
+	<skos:definition>Cloud Optimized GeoTIFF</skos:definition>
+	<skos:altLabel>COG</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/23a0f833-fc2b-4922-8998-371a4a18bd17"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3d2067ce-c20e-444b-90e3-76132d31f49f">
-	<skos:prefLabel xml:lang="en">text/csv</skos:prefLabel>
-	<skos:definition xml:lang="en">Comma-Separated Values</skos:definition>
-	<skos:altLabel xml:lang="en">CSV</skos:altLabel>
+	<skos:prefLabel>text/csv</skos:prefLabel>
+	<skos:definition>Comma-Separated Values</skos:definition>
+	<skos:altLabel>CSV</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/465809cc-e76c-4630-8594-bb8bd7a1a380"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/68e9db99-9b13-43a6-8437-4e546b72868e">
-	<skos:prefLabel xml:lang="en">application/geo+json</skos:prefLabel>
-	<skos:definition xml:lang="en">JavaScript Object Notation for Geographical Features</skos:definition>
-	<skos:altLabel xml:lang="en">GeoJSON</skos:altLabel>
+	<skos:prefLabel>application/geo+json</skos:prefLabel>
+	<skos:definition>JavaScript Object Notation for Geographical Features</skos:definition>
+	<skos:altLabel>GeoJSON</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/2648d5e0-a8fd-4cd0-8060-0c63e15d3a67"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/889c6342-f533-4633-8693-8fb1dd612130">
-	<skos:prefLabel xml:lang="en">image/tiff</skos:prefLabel>
-	<skos:definition xml:lang="en">Georeferenced Tagged Image File Format</skos:definition>
-	<skos:altLabel xml:lang="en">GeoTIFF</skos:altLabel>
+	<skos:prefLabel>image/tiff</skos:prefLabel>
+	<skos:definition>Georeferenced Tagged Image File Format</skos:definition>
+	<skos:altLabel>GeoTIFF</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/668db73b-2a1c-4e92-8e0e-fda3131b4aac"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/1d017254-c404-40f0-aed3-255f42d591dc">
-	<skos:prefLabel xml:lang="en">application/vnd.hdfgroup.hdf4</skos:prefLabel>
-	<skos:definition xml:lang="en">Hierarchical Data Format Version 4</skos:definition>
-	<skos:altLabel xml:lang="en">HDF-4</skos:altLabel>
+	<skos:prefLabel>application/vnd.hdfgroup.hdf4</skos:prefLabel>
+	<skos:definition>Hierarchical Data Format Version 4</skos:definition>
+	<skos:altLabel>HDF-4</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/e5c126f8-0435-4cef-880f-72a1d2d792f2"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/a449a33a-0f60-4fd8-bf0a-e4c96d362aab">
-	<skos:prefLabel xml:lang="en">application/vnd.hdfgroup.hdf5</skos:prefLabel>
-	<skos:definition xml:lang="en">Hierarchical Data Format Version 5</skos:definition>
-	<skos:altLabel xml:lang="en">HDF-5</skos:altLabel>
+	<skos:prefLabel>application/vnd.hdfgroup.hdf5</skos:prefLabel>
+	<skos:definition>Hierarchical Data Format Version 5</skos:definition>
+	<skos:altLabel>HDF-5</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/1c406abc-104d-4517-96b8-dbbcf515f00f"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/48b1c42f-e6de-45e7-87f4-990cb053323d">
-	<skos:prefLabel xml:lang="en">application/vnd.google-earth.kml+xml</skos:prefLabel>
-	<skos:definition xml:lang="en">Keyhole Markup Language</skos:definition>
-	<skos:altLabel xml:lang="en">KML</skos:altLabel>
+	<skos:prefLabel>application/vnd.google-earth.kml+xml</skos:prefLabel>
+	<skos:definition>Keyhole Markup Language</skos:definition>
+	<skos:altLabel>KML</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/809da52c-3147-403c-8d4e-e06119ef89f9"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/80524c19-45f4-4821-b09c-3bc182fdac44">
-	<skos:prefLabel xml:lang="en">application/vnd.google-earth.kmz</skos:prefLabel>
-	<skos:definition xml:lang="en">Keyhole Markup Language Zipped</skos:definition>
-	<skos:altLabel xml:lang="en">KMZ</skos:altLabel>
+	<skos:prefLabel>application/vnd.google-earth.kmz</skos:prefLabel>
+	<skos:definition>Keyhole Markup Language Zipped</skos:definition>
+	<skos:altLabel>KMZ</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/e6ab1f01-1c2c-46a5-97fa-5b8bb874fc31"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/22419e47-b2a9-46fb-8214-7c75c956963d">
-	<skos:prefLabel xml:lang="en">application/netcdf</skos:prefLabel>
-	<skos:definition xml:lang="en">Network Common Data Format</skos:definition>
-	<skos:altLabel xml:lang="en">NetCDF</skos:altLabel>
+	<skos:prefLabel>application/netcdf</skos:prefLabel>
+	<skos:definition>Network Common Data Format</skos:definition>
+	<skos:altLabel>NetCDF</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/f7fd0224-feaa-4a30-b5c1-0af088017f76"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/66736165-5dc2-4ae7-a97f-f07795b85023">
-	<skos:prefLabel xml:lang="en">application/pdf</skos:prefLabel>
-	<skos:definition xml:lang="en">Portable Document Format</skos:definition>
-	<skos:altLabel xml:lang="en">PDF</skos:altLabel>
+	<skos:prefLabel>application/pdf</skos:prefLabel>
+	<skos:definition>Portable Document Format</skos:definition>
+	<skos:altLabel>PDF</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/ac392872-1571-4bfd-94dd-81f93d9f1fd0"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/e41fdc9a-bfdb-4df4-9fad-6fc991cf3ce1">
-	<skos:prefLabel xml:lang="en">application/yaml</skos:prefLabel>
-	<skos:definition xml:lang="en">YAML Ain't Markup Language</skos:definition>
-	<skos:altLabel xml:lang="en">YAML</skos:altLabel>
+	<skos:prefLabel>application/yaml</skos:prefLabel>
+	<skos:definition>YAML Ain't Markup Language</skos:definition>
+	<skos:altLabel>YAML</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/de132e9b-fc00-4c79-8a65-57f774d9a673"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/80431332-d1cc-498b-8228-3a421cca57b4">
-	<skos:prefLabel xml:lang="en">application/xml</skos:prefLabel>
-	<skos:definition xml:lang="en">Extensible Markup Language</skos:definition>
-	<skos:altLabel xml:lang="en">XML</skos:altLabel>
+	<skos:prefLabel>application/xml</skos:prefLabel>
+	<skos:definition>Extensible Markup Language</skos:definition>
+	<skos:altLabel>XML</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/9efbc54a-b45c-47af-bac7-20e504483dc4"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/2d1abeca-bc3a-4949-be5b-9b8b669a848d">
-	<skos:prefLabel xml:lang="en">application/vnd.zarr</skos:prefLabel>
-	<skos:definition xml:lang="en">Chunked Compressed N-dimensional Arrays</skos:definition>
-	<skos:altLabel xml:lang="en">Zarr</skos:altLabel>
+	<skos:prefLabel>application/vnd.zarr</skos:prefLabel>
+	<skos:definition>Chunked Compressed N-dimensional Arrays</skos:definition>
+	<skos:altLabel>Zarr</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/ed9804d8-e1ad-4209-8fea-30fba3d47ed7"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/eff263e5-66e7-4cea-8514-3f19ccfeca39">
-	<skos:prefLabel xml:lang="en">application/zip</skos:prefLabel>
-	<skos:definition xml:lang="en">ZIP</skos:definition>
-	<skos:altLabel xml:lang="en">ZIP</skos:altLabel>
+	<skos:prefLabel>application/zip</skos:prefLabel>
+	<skos:definition>ZIP</skos:definition>
+	<skos:altLabel>ZIP</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/b2dc6c3f-d9a7-4638-8166-e12182bf7143"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/166ad1c5-677f-4807-99ac-c94fa98133a2">
-	<skos:prefLabel xml:lang="en">text/html</skos:prefLabel>
-	<skos:definition xml:lang="en">HyperText Markup Language</skos:definition>
-	<skos:altLabel xml:lang="en">HTML</skos:altLabel>
+	<skos:prefLabel>text/html</skos:prefLabel>
+	<skos:definition>HyperText Markup Language</skos:definition>
+	<skos:altLabel>HTML</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/d896a8cc-4fce-4a8d-86bc-185b324fab2b"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3612987a-508b-4060-aed5-f7efa67c81b9">
-	<skos:prefLabel xml:lang="en">application/json</skos:prefLabel>
-	<skos:definition xml:lang="en">JavaScript Object Notation</skos:definition>
-	<skos:altLabel xml:lang="en">JSON</skos:altLabel>
+	<skos:prefLabel>application/json</skos:prefLabel>
+	<skos:definition>JavaScript Object Notation</skos:definition>
+	<skos:altLabel>JSON</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/6a602f95-1d4d-483f-90e6-674dec7bc01b"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/5e0cc75e-41ec-4438-b2ff-bbd57a01a453">
-	<skos:prefLabel xml:lang="en">text/plain</skos:prefLabel>
-	<skos:definition xml:lang="en">Text File</skos:definition>
-	<skos:altLabel xml:lang="en">Text</skos:altLabel>
+	<skos:prefLabel>text/plain</skos:prefLabel>
+	<skos:definition>Text File</skos:definition>
+	<skos:altLabel>Text</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/7de32ba8-eb3a-4e02-add3-3d828e46bd57"/>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/c13d68e4-c1af-4535-8d9d-8ee39db3eea0">
-	<skos:prefLabel xml:lang="en">application/octet-stream</skos:prefLabel>
-	<skos:definition xml:lang="en">Binary</skos:definition>
-	<skos:altLabel xml:lang="en">Binary</skos:altLabel>
+	<skos:prefLabel>application/octet-stream</skos:prefLabel>
+	<skos:definition>Binary</skos:definition>
+	<skos:altLabel>Binary</skos:altLabel>
 	<skos:exactMatch rdf:resource="https://gcmd.earthdata.nasa.gov/kms/concept/3a3d2a90-5cf6-4ddd-a3c4-c88fa0c6941d"/>
 </rdf:Description>
 
@@ -1247,16 +1248,16 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/measurementtype">
 	<dct:title xml:lang="en">Measurement Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/04 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/04 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/4486b92c-268a-4450-9d2b-7060f0b9e4ce">
-	<skos:prefLabel xml:lang="en">ABSORPTION</skos:prefLabel>
+	<skos:prefLabel>ABSORPTION</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/0d869967-79c4-4e52-af20-d7f41f7d2eed">
-	<skos:prefLabel xml:lang="en">EMISSION</skos:prefLabel>
+	<skos:prefLabel>EMISSION</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/4486b92c-268a-4450-9d2b-7060f0b9e4ce">
@@ -1294,158 +1295,158 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/operationalMode">
 	<dct:title xml:lang="en">Operational Mode</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/04 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/04 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/6e331e28-a382-4bc0-b82e-9e6152d206d3">
-	<skos:prefLabel xml:lang="en">BM</skos:prefLabel>
-	<skos:definition xml:lang="en">Beam Multi</skos:definition>
+	<skos:prefLabel>BM</skos:prefLabel>
+	<skos:definition>Beam Multi</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/a0f21793-770d-4b1d-979a-9550445a8a1c">
-	<skos:prefLabel xml:lang="en">BMF</skos:prefLabel>
-	<skos:definition xml:lang="en">Beam Multi Fine</skos:definition>
+	<skos:prefLabel>BMF</skos:prefLabel>
+	<skos:definition>Beam Multi Fine</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/39bb41cb-1154-4042-bec0-c1907619272e">
-	<skos:prefLabel xml:lang="en">BMW</skos:prefLabel>
-	<skos:definition xml:lang="en">Beam Multi Wide</skos:definition>
+	<skos:prefLabel>BMW</skos:prefLabel>
+	<skos:definition>Beam Multi Wide</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/f9dd3d4e-b2a4-4f4d-b4dd-1a48273719ab">
-	<skos:prefLabel xml:lang="en">BMWS</skos:prefLabel>
-	<skos:definition xml:lang="en">Beam Multi Wide Fine</skos:definition>
-</rdf:Description>
-
-<rdf:Description rdf:about="https://earth.esa.int/concept/1b969e2f-1fba-4121-b9a6-3a7b5249c189">
-	<skos:prefLabel xml:lang="en">BXF</skos:prefLabel>
-	<skos:definition xml:lang="en">Beam Fine</skos:definition>
+	<skos:prefLabel>BMWS</skos:prefLabel>
+	<skos:definition>Beam Multi Wide Fine</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/33ccd075-dbbe-4020-a6cf-ecdf327da524">
-	<skos:prefLabel xml:lang="en">BS</skos:prefLabel>
-	<skos:definition xml:lang="en">Beam Single</skos:definition>
+	<skos:prefLabel>BS</skos:prefLabel>
+	<skos:definition>Beam Single</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/7aca6685-ad91-4e97-aa8c-63e03607938c">
-	<skos:prefLabel xml:lang="en">BSF</skos:prefLabel>
-	<skos:definition xml:lang="en">Beam Single Fine</skos:definition>
+	<skos:prefLabel>BSF</skos:prefLabel>
+	<skos:definition>Beam Single Fine</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/337b8e76-4a4f-4057-8021-c102182c5d4d">
-	<skos:prefLabel xml:lang="en">BSW</skos:prefLabel>
-	<skos:definition xml:lang="en">Beam Single Wide</skos:definition>
+	<skos:prefLabel>BSW</skos:prefLabel>
+	<skos:definition>Beam Single Wide</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/1ba1f52f-6825-4fd0-92aa-15e9c0d90c61">
-	<skos:prefLabel xml:lang="en">BSWF</skos:prefLabel>
-	<skos:definition xml:lang="en">Beam Single Wide Fine</skos:definition>
+	<skos:prefLabel>BSWF</skos:prefLabel>
+	<skos:definition>Beam Single Wide Fine</skos:definition>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://earth.esa.int/concept/1b969e2f-1fba-4121-b9a6-3a7b5249c189">
+	<skos:prefLabel>BXF</skos:prefLabel>
+	<skos:definition>Beam Fine</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/94b313f2-da4a-428f-87a1-c5b99e63f11b">
-	<skos:prefLabel xml:lang="en">HI</skos:prefLabel>
-	<skos:definition xml:lang="en">Himage Mode</skos:definition>
+	<skos:prefLabel>HI</skos:prefLabel>
+	<skos:definition>Himage Mode</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/8223e731-810f-47bf-acff-425e849d4e88">
-	<skos:prefLabel xml:lang="en">HS</skos:prefLabel>
-	<skos:definition xml:lang="en">Hyperspectral</skos:definition>
+	<skos:prefLabel>HS</skos:prefLabel>
+	<skos:definition>Hyperspectral</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/6fd15cf6-0790-4e1c-bcb3-5d6fb7119a26">
-	<skos:prefLabel xml:lang="en">IM</skos:prefLabel>
-	<skos:definition xml:lang="en">Image Mode</skos:definition>
+	<skos:prefLabel>IM</skos:prefLabel>
+	<skos:definition>Image Mode</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/cc442e51-a016-482f-9e19-64bb3e736abd">
-	<skos:prefLabel xml:lang="en">MS</skos:prefLabel>
-	<skos:definition xml:lang="en">Multispectral</skos:definition>
+	<skos:prefLabel>MS</skos:prefLabel>
+	<skos:definition>Multispectral</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/ad375f56-5f90-4484-806f-5e3782d04071">
-	<skos:prefLabel xml:lang="en">MS2B</skos:prefLabel>
-	<skos:definition xml:lang="en">Multispectral 2 Bands</skos:definition>
+	<skos:prefLabel>MS2B</skos:prefLabel>
+	<skos:definition>Multispectral 2 Bands</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/2891075e-e072-48cf-a15c-c5e875b96feb">
-	<skos:prefLabel xml:lang="en">MS3B</skos:prefLabel>
-	<skos:definition xml:lang="en">Multispectral 3 Bands</skos:definition>
+	<skos:prefLabel>MS3B</skos:prefLabel>
+	<skos:definition>Multispectral 3 Bands</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/d1880bd4-44bb-4b47-8c09-bf6be97043ee">
-	<skos:prefLabel xml:lang="en">MS4B</skos:prefLabel>
-	<skos:definition xml:lang="en">Multispectral 4 Bands</skos:definition>
+	<skos:prefLabel>MS4B</skos:prefLabel>
+	<skos:definition>Multispectral 4 Bands</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/eaba8cfb-feb8-4a18-ba9f-de7899fbb81c">
-	<skos:prefLabel xml:lang="en">MS7B</skos:prefLabel>
-	<skos:definition xml:lang="en">Multispectral 7 Bands</skos:definition>
+	<skos:prefLabel>MS7B</skos:prefLabel>
+	<skos:definition>Multispectral 7 Bands</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3ed3cccf-6e6a-47e2-aca9-3a38bf621a7b">
-	<skos:prefLabel xml:lang="en">MS8B</skos:prefLabel>
-	<skos:definition xml:lang="en">Multispectral 8 Bands</skos:definition>
+	<skos:prefLabel>MS8B</skos:prefLabel>
+	<skos:definition>Multispectral 8 Bands</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/74002b16-a4c8-4c27-817d-21623eb9afc0">
-	<skos:prefLabel xml:lang="en">PAN</skos:prefLabel>
-	<skos:definition xml:lang="en">Panchromatic</skos:definition>
+	<skos:prefLabel>PAN</skos:prefLabel>
+	<skos:definition>Panchromatic</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3c5ac47b-3d28-42fb-9028-a36bf41609d5">
-	<skos:prefLabel xml:lang="en">PLR</skos:prefLabel>
-	<skos:definition xml:lang="en">Polarimetric Mode</skos:definition>
+	<skos:prefLabel>PLR</skos:prefLabel>
+	<skos:definition>Polarimetric Mode</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/12e93fa3-3e28-47c5-b170-e06bcd0314c1">
-	<skos:prefLabel xml:lang="en">PP</skos:prefLabel>
-	<skos:definition xml:lang="en">PingPong Mode</skos:definition>
+	<skos:prefLabel>PP</skos:prefLabel>
+	<skos:definition>PingPong Mode</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/e8fc43b2-5068-4872-8877-5957c9450bce">
-	<skos:prefLabel xml:lang="en">SC</skos:prefLabel>
-	<skos:definition xml:lang="en">ScanSAR</skos:definition>
+	<skos:prefLabel>SC</skos:prefLabel>
+	<skos:definition>ScanSAR</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/38dc2661-c265-4815-b09d-1d26aa3d49d7">
-	<skos:prefLabel xml:lang="en">SCH</skos:prefLabel>
-	<skos:definition xml:lang="en">ScanSAR Huge</skos:definition>
+	<skos:prefLabel>SCH</skos:prefLabel>
+	<skos:definition>ScanSAR Huge</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/6e7f5ffa-193e-41d6-a928-1faf8b7df2f8">
-	<skos:prefLabel xml:lang="en">SCN</skos:prefLabel>
-	<skos:definition xml:lang="en">ScanSAR Narrow</skos:definition>
+	<skos:prefLabel>SCN</skos:prefLabel>
+	<skos:definition>ScanSAR Narrow</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/2b987bb1-782b-4ca4-9f4b-e8e356d2bb19">
-	<skos:prefLabel xml:lang="en">SCW</skos:prefLabel>
-	<skos:definition xml:lang="en">ScanSAR Wide</skos:definition>
+	<skos:prefLabel>SCW</skos:prefLabel>
+	<skos:definition>ScanSAR Wide</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/b7a75cb2-4525-4008-ad4a-76e5bca14030">
-	<skos:prefLabel xml:lang="en">SL</skos:prefLabel>
-	<skos:definition xml:lang="en">Spotlight</skos:definition>
+	<skos:prefLabel>SL</skos:prefLabel>
+	<skos:definition>Spotlight</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/5fd9f234-8e3d-405e-908d-54fb2c74be3b">
-	<skos:prefLabel xml:lang="en">SM</skos:prefLabel>
-	<skos:definition xml:lang="en">Stripmap</skos:definition>
+	<skos:prefLabel>SM</skos:prefLabel>
+	<skos:definition>Stripmap</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/d05ebe06-fcf0-4a3f-95c1-c78daf016fb7">
-	<skos:prefLabel xml:lang="en">SMF</skos:prefLabel>
-	<skos:definition xml:lang="en">Stripmap Fine</skos:definition>
+	<skos:prefLabel>SMF</skos:prefLabel>
+	<skos:definition>Stripmap Fine</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/dc27fbe2-50b4-4ec3-b8e9-c64a2e119651">
-	<skos:prefLabel xml:lang="en">SMW</skos:prefLabel>
-	<skos:definition xml:lang="en">Stripmap Wide</skos:definition>
+	<skos:prefLabel>SMW</skos:prefLabel>
+	<skos:definition>Stripmap Wide</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/67a4600f-5691-44cf-aa6c-43d70776dab6">
-	<skos:prefLabel xml:lang="en">STB</skos:prefLabel>
-	<skos:definition xml:lang="en">Standard Beam</skos:definition>
+	<skos:prefLabel>STB</skos:prefLabel>
+	<skos:definition>Standard Beam</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/6e331e28-a382-4bc0-b82e-9e6152d206d3">
@@ -1464,10 +1465,6 @@
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
 </rdf:Description>
 
-<rdf:Description rdf:about="https://earth.esa.int/concept/1b969e2f-1fba-4121-b9a6-3a7b5249c189">
-	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-</rdf:Description>
-
 <rdf:Description rdf:about="https://earth.esa.int/concept/33ccd075-dbbe-4020-a6cf-ecdf327da524">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
 </rdf:Description>
@@ -1481,6 +1478,10 @@
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/1ba1f52f-6825-4fd0-92aa-15e9c0d90c61">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://earth.esa.int/concept/1b969e2f-1fba-4121-b9a6-3a7b5249c189">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
 </rdf:Description>
 
@@ -1584,10 +1585,6 @@
 	<skos:inScheme rdf:resource="https://earth.esa.int/concepts/concept_scheme/operationalMode"/>
 </rdf:Description>
 
-<rdf:Description rdf:about="https://earth.esa.int/concept/1b969e2f-1fba-4121-b9a6-3a7b5249c189">
-	<skos:inScheme rdf:resource="https://earth.esa.int/concepts/concept_scheme/operationalMode"/>
-</rdf:Description>
-
 <rdf:Description rdf:about="https://earth.esa.int/concept/33ccd075-dbbe-4020-a6cf-ecdf327da524">
 	<skos:inScheme rdf:resource="https://earth.esa.int/concepts/concept_scheme/operationalMode"/>
 </rdf:Description>
@@ -1601,6 +1598,10 @@
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/1ba1f52f-6825-4fd0-92aa-15e9c0d90c61">
+	<skos:inScheme rdf:resource="https://earth.esa.int/concepts/concept_scheme/operationalMode"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://earth.esa.int/concept/1b969e2f-1fba-4121-b9a6-3a7b5249c189">
 	<skos:inScheme rdf:resource="https://earth.esa.int/concepts/concept_scheme/operationalMode"/>
 </rdf:Description>
 
@@ -1722,14 +1723,6 @@
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/operationalMode">
-	<skos:hasTopConcept rdf:resource="https://earth.esa.int/concept/1b969e2f-1fba-4121-b9a6-3a7b5249c189"/>
-</rdf:Description>
-
-<rdf:Description rdf:about="https://earth.esa.int/concept/1b969e2f-1fba-4121-b9a6-3a7b5249c189">
-	<skos:topConceptOf rdf:resource="https://earth.esa.int/concepts/concept_scheme/operationalMode"/>
-</rdf:Description>
-
-<rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/operationalMode">
 	<skos:hasTopConcept rdf:resource="https://earth.esa.int/concept/33ccd075-dbbe-4020-a6cf-ecdf327da524"/>
 </rdf:Description>
 
@@ -1758,6 +1751,14 @@
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/1ba1f52f-6825-4fd0-92aa-15e9c0d90c61">
+	<skos:topConceptOf rdf:resource="https://earth.esa.int/concepts/concept_scheme/operationalMode"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/operationalMode">
+	<skos:hasTopConcept rdf:resource="https://earth.esa.int/concept/1b969e2f-1fba-4121-b9a6-3a7b5249c189"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://earth.esa.int/concept/1b969e2f-1fba-4121-b9a6-3a7b5249c189">
 	<skos:topConceptOf rdf:resource="https://earth.esa.int/concepts/concept_scheme/operationalMode"/>
 </rdf:Description>
 
@@ -1931,16 +1932,16 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/orbitdirectiontype">
 	<dct:title xml:lang="en">Orbit Direction Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/04 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/04 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/73f84556-d5d3-40eb-9b39-8339ff88e3cc">
-	<skos:prefLabel xml:lang="en">ASCENDING</skos:prefLabel>
+	<skos:prefLabel>ASCENDING</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/a0598299-642e-4e8d-a4de-b62c3dc8e362">
-	<skos:prefLabel xml:lang="en">DESCENDING</skos:prefLabel>
+	<skos:prefLabel>DESCENDING</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/73f84556-d5d3-40eb-9b39-8339ff88e3cc">
@@ -1978,23 +1979,23 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/orbittype">
 	<dct:title xml:lang="en">Orbit Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/04 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/04 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/b78c656b-862e-4d71-9da4-ca2b3bfb9fe7">
-	<skos:prefLabel xml:lang="en">GEO</skos:prefLabel>
-	<skos:definition xml:lang="en">Geostationary Orbit</skos:definition>
+	<skos:prefLabel>GEO</skos:prefLabel>
+	<skos:definition>Geostationary Orbit</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/70adb3ee-e67b-45a6-9509-41e54030f315">
-	<skos:prefLabel xml:lang="en">LEO</skos:prefLabel>
-	<skos:definition xml:lang="en">Low Earth orbit</skos:definition>
+	<skos:prefLabel>LEO</skos:prefLabel>
+	<skos:definition>Low Earth orbit</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/8e8b5e64-af0a-4ef9-805e-0bee03619af4">
-	<skos:prefLabel xml:lang="en">MEO</skos:prefLabel>
-	<skos:definition xml:lang="en">Medium earth orbit refers to a specific region in space situated between Low Earth Orbit (LEO) and Geostationary Orbit (GEO). MEO satellites occupy an altitude range typically between 2,000 to 36,000 kilometres (1,243 to 22,300 miles) above the Earth's surface.</skos:definition>
+	<skos:prefLabel>MEO</skos:prefLabel>
+	<skos:definition>Medium earth orbit refers to a specific region in space situated between Low Earth Orbit (LEO) and Geostationary Orbit (GEO). MEO satellites occupy an altitude range typically between 2,000 to 36,000 kilometres (1,243 to 22,300 miles) above the Earth's surface.</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/b78c656b-862e-4d71-9da4-ca2b3bfb9fe7">
@@ -2048,64 +2049,64 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/polarisationchannels">
 	<dct:title xml:lang="en">Polarisation Channels Types</dct:title>
-	<dct:description xml:lang="en">Polarisation channels transmit/receive configuration: horizontal, vertical.</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/04 - Initial version</skos:changeNote>
+	<dct:description>Polarisation channels transmit/receive configuration: horizontal, vertical.</dct:description>
+	<skos:changeNote>2026/06/04 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/f68075b5-571e-425b-9001-604b3ebc1520">
-	<skos:prefLabel xml:lang="en">HH</skos:prefLabel>
+	<skos:prefLabel>HH</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/a140ce8f-7a5b-450b-9071-0f176dd20ff9">
-	<skos:prefLabel xml:lang="en">HV</skos:prefLabel>
+	<skos:prefLabel>HV</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/46113b30-3546-45a8-ac29-29c103090478">
-	<skos:prefLabel xml:lang="en">VH</skos:prefLabel>
+	<skos:prefLabel>VH</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/120e38e2-d913-4204-83da-6cba47d0de32">
-	<skos:prefLabel xml:lang="en">VV</skos:prefLabel>
+	<skos:prefLabel>VV</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/8852562b-bc62-47f1-a827-1b057147cde9">
-	<skos:prefLabel xml:lang="en">HH, VV</skos:prefLabel>
+	<skos:prefLabel>HH, VV</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/b65e8463-5de5-4b8d-9a9f-fa0e245ec5dd">
-	<skos:prefLabel xml:lang="en">HH, VH</skos:prefLabel>
+	<skos:prefLabel>HH, VH</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/aadaa6dd-0df7-4e06-814e-32c426e8374f">
-	<skos:prefLabel xml:lang="en">HH, HV</skos:prefLabel>
+	<skos:prefLabel>HH, HV</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3f05ab33-4757-4ff2-80c3-dddea7496333">
-	<skos:prefLabel xml:lang="en">VH, VV</skos:prefLabel>
+	<skos:prefLabel>VH, VV</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/1b4cde1f-9879-4f8e-8b5e-7f6b3c6b512f">
-	<skos:prefLabel xml:lang="en">VH, HV</skos:prefLabel>
+	<skos:prefLabel>VH, HV</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/4741d76d-1c63-4616-b524-38bf43a04835">
-	<skos:prefLabel xml:lang="en">VV, HV</skos:prefLabel>
+	<skos:prefLabel>VV, HV</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/abb7f613-7eaa-4062-ad51-dfcbc82353e0">
-	<skos:prefLabel xml:lang="en">VV, VH</skos:prefLabel>
+	<skos:prefLabel>VV, VH</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/9be075b2-3138-4c7b-8847-7283946ec61f">
-	<skos:prefLabel xml:lang="en">HV, VH</skos:prefLabel>
+	<skos:prefLabel>HV, VH</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/8d34793b-c501-414e-a85c-465056d6fc07">
-	<skos:prefLabel xml:lang="en">HH, HV, VH, VV</skos:prefLabel>
+	<skos:prefLabel>HH, HV, VH, VV</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/f6c83709-8808-4d56-8d78-49a72555b591">
-	<skos:prefLabel xml:lang="en">UNDEFINED</skos:prefLabel>
+	<skos:prefLabel>UNDEFINED</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/f68075b5-571e-425b-9001-604b3ebc1520">
@@ -2335,28 +2336,28 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/polarisationmode">
 	<dct:title xml:lang="en">Polarisation Mode Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/04 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/04 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/ede23e56-ee11-4eea-9a85-1132c8b0e799">
-	<skos:prefLabel xml:lang="en">S</skos:prefLabel>
-	<skos:definition xml:lang="en">Single</skos:definition>
+	<skos:prefLabel>S</skos:prefLabel>
+	<skos:definition>Single</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/a13dc0fa-a75a-407d-b3cc-fb622fed9ea3">
-	<skos:prefLabel xml:lang="en">D</skos:prefLabel>
-	<skos:definition xml:lang="en">Dual</skos:definition>
+	<skos:prefLabel>D</skos:prefLabel>
+	<skos:definition>Dual</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/d322d7e9-af1a-4abb-9bbf-182fa4ae0027">
-	<skos:prefLabel xml:lang="en">T</skos:prefLabel>
-	<skos:definition xml:lang="en">Twin</skos:definition>
+	<skos:prefLabel>T</skos:prefLabel>
+	<skos:definition>Twin</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/879b0e99-631f-4c2b-b246-b303bf0f3bb8">
-	<skos:prefLabel xml:lang="en">Q</skos:prefLabel>
-	<skos:definition xml:lang="en">Quad</skos:definition>
+	<skos:prefLabel>Q</skos:prefLabel>
+	<skos:definition>Quad</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/ede23e56-ee11-4eea-9a85-1132c8b0e799">
@@ -2426,57 +2427,57 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/processingleveltype">
 	<dct:title xml:lang="en">Processing Level Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/12 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/12 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/da94b885-9fc8-4116-8fba-e2c35ddd7ede">
-	<skos:prefLabel xml:lang="en">0</skos:prefLabel>
+	<skos:prefLabel>0</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/797a0cfa-1c98-4ede-be3f-1e2d0d64642c">
-	<skos:prefLabel xml:lang="en">1</skos:prefLabel>
+	<skos:prefLabel>1</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/e559d2e9-4623-4729-aa21-3e3418bf75b8">
-	<skos:prefLabel xml:lang="en">1A</skos:prefLabel>
+	<skos:prefLabel>1A</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3d383686-5cef-4e3f-8a71-dbe1f6db8d38">
-	<skos:prefLabel xml:lang="en">1B</skos:prefLabel>
+	<skos:prefLabel>1B</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/7e26cf9d-c5b3-40f2-a5bd-8e999677e710">
-	<skos:prefLabel xml:lang="en">1C</skos:prefLabel>
+	<skos:prefLabel>1C</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/fd7c8e5f-d0e5-4e88-a2d1-a782b5ccfe2e">
-	<skos:prefLabel xml:lang="en">1D</skos:prefLabel>
+	<skos:prefLabel>1D</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/0a78cff9-7ef3-4af2-80dd-190b857eeb95">
-	<skos:prefLabel xml:lang="en">2</skos:prefLabel>
+	<skos:prefLabel>2</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/2371fdf7-1e0f-4a87-8bd7-d35d967e3e79">
-	<skos:prefLabel xml:lang="en">2A</skos:prefLabel>
+	<skos:prefLabel>2A</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/8be8c887-b252-4170-8d3e-3be2ab2173fb">
-	<skos:prefLabel xml:lang="en">2B</skos:prefLabel>
+	<skos:prefLabel>2B</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/32c4fbac-7c0f-4e0c-88b2-31978296486d">
-	<skos:prefLabel xml:lang="en">2C</skos:prefLabel>
+	<skos:prefLabel>2C</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/714db7fe-dad0-4fcb-9a77-3b7f0861a2ba">
-	<skos:prefLabel xml:lang="en">3</skos:prefLabel>
+	<skos:prefLabel>3</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/14847ef3-3c74-447c-a1e4-d2396db9c116">
-	<skos:prefLabel xml:lang="en">SYN</skos:prefLabel>
-	<skos:definition xml:lang="en">Synergetic Products</skos:definition>
+	<skos:prefLabel>SYN</skos:prefLabel>
+	<skos:definition>Synergetic Products</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/da94b885-9fc8-4116-8fba-e2c35ddd7ede">
@@ -2674,28 +2675,28 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/processingmode">
 	<dct:title xml:lang="en">Processing Mode Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/12 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/12 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/76836944-cc89-4dc7-9b61-744a964d0837">
-	<skos:prefLabel xml:lang="en">NRT</skos:prefLabel>
+	<skos:prefLabel>NRT</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/15f6cae9-b374-4407-a74a-f69f2d397607">
-	<skos:prefLabel xml:lang="en">NOMINAL</skos:prefLabel>
+	<skos:prefLabel>NOMINAL</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/2cd0cd08-0c7a-402d-948a-8dbaba8ffb17">
-	<skos:prefLabel xml:lang="en">BACKLOGGED</skos:prefLabel>
+	<skos:prefLabel>BACKLOGGED</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/87626b64-fe44-407b-b0b4-fd2abc40abb6">
-	<skos:prefLabel xml:lang="en">REPROCESSED</skos:prefLabel>
+	<skos:prefLabel>REPROCESSED</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/e3cb6eb4-535b-419f-80b3-5b87ce07bf84">
-	<skos:prefLabel xml:lang="en">VALIDATE</skos:prefLabel>
+	<skos:prefLabel>VALIDATE</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/76836944-cc89-4dc7-9b61-744a964d0837">
@@ -2781,36 +2782,36 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/productcontenttype">
 	<dct:title xml:lang="en">Product Content Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/12 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/12 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/b4b1797a-405c-431b-aeac-0f1606e0e490">
-	<skos:prefLabel xml:lang="en">COASTAL</skos:prefLabel>
+	<skos:prefLabel>COASTAL</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/d20d40c3-141d-4f0e-a88e-cbef525f61d8">
-	<skos:prefLabel xml:lang="en">CONTINENTAL</skos:prefLabel>
+	<skos:prefLabel>CONTINENTAL</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/2309732a-e6d9-4486-b32c-45fe872fdf9d">
-	<skos:prefLabel xml:lang="en">HYDROLOGY</skos:prefLabel>
+	<skos:prefLabel>HYDROLOGY</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/cee8d930-517c-40ad-adca-2a69c703c2c9">
-	<skos:prefLabel xml:lang="en">ICE</skos:prefLabel>
+	<skos:prefLabel>ICE</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/eaa87a6f-711c-4ca2-a875-ab15b2406140">
-	<skos:prefLabel xml:lang="en">OPEN_OCEAN</skos:prefLabel>
+	<skos:prefLabel>OPEN_OCEAN</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/d2298909-6d75-446a-861e-04ffadb986ca">
-	<skos:prefLabel xml:lang="en">OTHER</skos:prefLabel>
+	<skos:prefLabel>OTHER</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/5c7c2c81-1b44-4346-ada3-ee7530a07fce">
-	<skos:prefLabel xml:lang="en">REGIONAL</skos:prefLabel>
+	<skos:prefLabel>REGIONAL</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/b4b1797a-405c-431b-aeac-0f1606e0e490">
@@ -2928,16 +2929,16 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/qualitydegradationquotationmode">
 	<dct:title xml:lang="en">Quality Degradation Quotation Mode Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/12 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/12 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/4dc8e8bb-4624-4656-b15d-2be07db60219">
-	<skos:prefLabel xml:lang="en">AUTOMATIC</skos:prefLabel>
+	<skos:prefLabel>AUTOMATIC</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/2a51370e-ed22-42a9-b13a-e8344ba084c9">
-	<skos:prefLabel xml:lang="en">MANUAL</skos:prefLabel>
+	<skos:prefLabel>MANUAL</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/4dc8e8bb-4624-4656-b15d-2be07db60219">
@@ -2975,16 +2976,16 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/qualitydegradationtag">
 	<dct:title xml:lang="en">Quality Degradation Tag Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/12 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/12 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/0747635e-0455-477e-af61-2f9b4e6639d6">
-	<skos:prefLabel xml:lang="en">RADIOMETRY</skos:prefLabel>
+	<skos:prefLabel>RADIOMETRY</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/dd5eaddb-103b-444c-aac3-84161add23ef">
-	<skos:prefLabel xml:lang="en">GEOLOCATION</skos:prefLabel>
+	<skos:prefLabel>GEOLOCATION</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/0747635e-0455-477e-af61-2f9b4e6639d6">
@@ -3022,16 +3023,16 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/qualitystatus">
 	<dct:title xml:lang="en">Quality Status Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/12 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/12 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/6603fcae-fd09-496b-9a24-05b995b486de">
-	<skos:prefLabel xml:lang="en">DEGRADED</skos:prefLabel>
+	<skos:prefLabel>DEGRADED</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/84f25b26-24bc-4399-a67b-219683d60281">
-	<skos:prefLabel xml:lang="en">NOMINAL</skos:prefLabel>
+	<skos:prefLabel>NOMINAL</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/6603fcae-fd09-496b-9a24-05b995b486de">
@@ -3069,32 +3070,32 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/sensortype">
 	<dct:title xml:lang="en">Sensor Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/04 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/04 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/db76f301-8f0e-4c25-bf2e-3f30fa431e77">
-	<skos:prefLabel xml:lang="en">OPTICAL</skos:prefLabel>
+	<skos:prefLabel>OPTICAL</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/1057f2c4-78e1-41f6-830a-9fdf94559629">
-	<skos:prefLabel xml:lang="en">ALTIMETRIC</skos:prefLabel>
+	<skos:prefLabel>ALTIMETRIC</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/91b6247e-84a9-4867-92f3-5eb1a40ade1c">
-	<skos:prefLabel xml:lang="en">RADAR</skos:prefLabel>
+	<skos:prefLabel>RADAR</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/8155742e-b51c-4720-a8b2-d9dd1bbf7bc0">
-	<skos:prefLabel xml:lang="en">ATMOSPHERIC</skos:prefLabel>
+	<skos:prefLabel>ATMOSPHERIC</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/36a91820-217a-4221-ba39-2f77fa2f436b">
-	<skos:prefLabel xml:lang="en">LIMB</skos:prefLabel>
+	<skos:prefLabel>LIMB</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/66c2bf10-1a19-4a7c-9da9-a477ed5c9144">
-	<skos:prefLabel xml:lang="en">LIDAR</skos:prefLabel>
+	<skos:prefLabel>LIDAR</skos:prefLabel>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/db76f301-8f0e-4c25-bf2e-3f30fa431e77">
@@ -3196,103 +3197,103 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/spectralrangetype">
 	<dct:title xml:lang="en">Spectral Range Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/04 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/04 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3fb62d2c-7bc6-420c-8202-1d4faff77540">
-	<skos:prefLabel xml:lang="en">UV</skos:prefLabel>
-	<skos:definition xml:lang="en">Ultraviolet: 10 nm &lt; λ &lt; 400 nm</skos:definition>
+	<skos:prefLabel>UV</skos:prefLabel>
+	<skos:definition>Ultraviolet: 10 nm &lt; λ &lt; 400 nm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/38a7b3e1-5d88-40fb-b048-2959cbbb586d">
-	<skos:prefLabel xml:lang="en">VIS</skos:prefLabel>
-	<skos:definition xml:lang="en">Visible: 400 nm &lt; λ &lt; 700 nm</skos:definition>
+	<skos:prefLabel>VIS</skos:prefLabel>
+	<skos:definition>Visible: 400 nm &lt; λ &lt; 700 nm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3b29f858-cc45-46e1-a4e1-55770b5e48c2">
-	<skos:prefLabel xml:lang="en">VNIR</skos:prefLabel>
-	<skos:definition xml:lang="en">Visible and Near-Infrared: 400 nm &lt; λ &lt; 1000 nm</skos:definition>
+	<skos:prefLabel>VNIR</skos:prefLabel>
+	<skos:definition>Visible and Near-Infrared: 400 nm &lt; λ &lt; 1000 nm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/1e43dd7c-a9fe-4825-a5a9-8e7b3c7ca69d">
-	<skos:prefLabel xml:lang="en">IR</skos:prefLabel>
-	<skos:definition xml:lang="en">Infrared: 0.7 μm &lt; λ &lt; 1000 μm</skos:definition>
+	<skos:prefLabel>IR</skos:prefLabel>
+	<skos:definition>Infrared: 0.7 μm &lt; λ &lt; 1000 μm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/8963e65f-35a3-497d-b46f-5a5db0fcdf77">
-	<skos:prefLabel xml:lang="en">NIR</skos:prefLabel>
-	<skos:definition xml:lang="en">Near Infrared: 0.7 μm &lt; λ &lt; 1.4 μm</skos:definition>
+	<skos:prefLabel>NIR</skos:prefLabel>
+	<skos:definition>Near Infrared: 0.7 μm &lt; λ &lt; 1.4 μm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/6ef2b92f-a4d8-48ba-a6b6-4e9e28c6b2f5">
-	<skos:prefLabel xml:lang="en">SWIR</skos:prefLabel>
-	<skos:definition xml:lang="en">Short Wavelength Infrared: 1.4 μm &lt; λ &lt; 3 μm</skos:definition>
+	<skos:prefLabel>SWIR</skos:prefLabel>
+	<skos:definition>Short Wavelength Infrared: 1.4 μm &lt; λ &lt; 3 μm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/0948eb64-80f7-4e34-8b3e-5bf138c83010">
-	<skos:prefLabel xml:lang="en">MWIR</skos:prefLabel>
-	<skos:definition xml:lang="en">Medium Wavelength Infrared: 3 μm &lt; λ &lt; 5 μm</skos:definition>
+	<skos:prefLabel>MWIR</skos:prefLabel>
+	<skos:definition>Medium Wavelength Infrared: 3 μm &lt; λ &lt; 5 μm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/5c8d300b-6965-4ca9-8ca8-29f0e4c5a4bd">
-	<skos:prefLabel xml:lang="en">TIR</skos:prefLabel>
-	<skos:definition xml:lang="en">Thermal Infrared (Long Wavelength Infrared - LWIR) : 8 μm &lt; λ &lt; 15 μm</skos:definition>
+	<skos:prefLabel>TIR</skos:prefLabel>
+	<skos:definition>Thermal Infrared (Long Wavelength Infrared - LWIR) : 8 μm &lt; λ &lt; 15 μm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/513a3858-4269-40ff-8b6e-746865ef809e">
-	<skos:prefLabel xml:lang="en">FIR</skos:prefLabel>
-	<skos:definition xml:lang="en">Far Infrared: 15 μm &lt; λ &lt; 1000 μm</skos:definition>
+	<skos:prefLabel>FIR</skos:prefLabel>
+	<skos:definition>Far Infrared: 15 μm &lt; λ &lt; 1000 μm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/6dd97e98-8282-430e-aca9-828cd6a3b834">
-	<skos:prefLabel xml:lang="en">MW</skos:prefLabel>
-	<skos:definition xml:lang="en">Microwaves: 1 mm &lt; λ &lt; 1 m</skos:definition>
+	<skos:prefLabel>MW</skos:prefLabel>
+	<skos:definition>Microwaves: 1 mm &lt; λ &lt; 1 m</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/54cc8ca3-2fe8-4557-9dee-1d0f00f4396e">
-	<skos:prefLabel xml:lang="en">Ka</skos:prefLabel>
-	<skos:definition xml:lang="en">Microwaves: 0.75 cm &lt; λ &lt; 1.13 cm</skos:definition>
+	<skos:prefLabel>Ka</skos:prefLabel>
+	<skos:definition>Microwaves: 0.75 cm &lt; λ &lt; 1.13 cm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/6eaca279-a87b-418f-91af-0c236803144f">
-	<skos:prefLabel xml:lang="en">K</skos:prefLabel>
-	<skos:definition xml:lang="en">Microwaves: 1.13 cm &lt; λ &lt; 1.67 cm</skos:definition>
+	<skos:prefLabel>K</skos:prefLabel>
+	<skos:definition>Microwaves: 1.13 cm &lt; λ &lt; 1.67 cm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/4112a65d-ce34-49f6-b804-dfdc4e84b1f5">
-	<skos:prefLabel xml:lang="en">Ku</skos:prefLabel>
-	<skos:definition xml:lang="en">Microwaves: 1.67 cm &lt; λ &lt; 2.4 cm</skos:definition>
+	<skos:prefLabel>Ku</skos:prefLabel>
+	<skos:definition>Microwaves: 1.67 cm &lt; λ &lt; 2.4 cm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/90877b01-2e54-4f07-a7ce-012ac87d634c">
-	<skos:prefLabel xml:lang="en">X</skos:prefLabel>
-	<skos:definition xml:lang="en">Microwaves: 2.4 cm &lt; λ &lt; 3.75 cm</skos:definition>
+	<skos:prefLabel>X</skos:prefLabel>
+	<skos:definition>Microwaves: 2.4 cm &lt; λ &lt; 3.75 cm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/396fd2fe-d748-46e5-b7b8-0931a49dc583">
-	<skos:prefLabel xml:lang="en">C</skos:prefLabel>
-	<skos:definition xml:lang="en">Microwaves: 3.75 cm &lt; λ &lt; 7.5 cm</skos:definition>
+	<skos:prefLabel>C</skos:prefLabel>
+	<skos:definition>Microwaves: 3.75 cm &lt; λ &lt; 7.5 cm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/8bfd93a3-de27-4e19-860d-08dea1ade529">
-	<skos:prefLabel xml:lang="en">S</skos:prefLabel>
-	<skos:definition xml:lang="en">Microwaves: 7.5 cm &lt; λ &lt; 15 cm</skos:definition>
+	<skos:prefLabel>S</skos:prefLabel>
+	<skos:definition>Microwaves: 7.5 cm &lt; λ &lt; 15 cm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/d04be258-de30-4812-97ce-5b8cbe737d58">
-	<skos:prefLabel xml:lang="en">L</skos:prefLabel>
-	<skos:definition xml:lang="en">Microwaves: 15 cm &lt; λ &lt; 30 cm</skos:definition>
+	<skos:prefLabel>L</skos:prefLabel>
+	<skos:definition>Microwaves: 15 cm &lt; λ &lt; 30 cm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/9c80f4c4-1662-45ad-b1b2-8bb810c52ac1">
-	<skos:prefLabel xml:lang="en">P</skos:prefLabel>
-	<skos:definition xml:lang="en">Microwaves: 30 cm &lt; λ &lt; 136.36 cm</skos:definition>
+	<skos:prefLabel>P</skos:prefLabel>
+	<skos:definition>Microwaves: 30 cm &lt; λ &lt; 136.36 cm</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/15a6c09e-4247-47ab-90df-306c30f67467">
-	<skos:prefLabel xml:lang="en">RW</skos:prefLabel>
-	<skos:definition xml:lang="en">Radio Waves: λ &gt; 1 m</skos:definition>
+	<skos:prefLabel>RW</skos:prefLabel>
+	<skos:definition>Radio Waves: λ &gt; 1 m</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3fb62d2c-7bc6-420c-8202-1d4faff77540">
@@ -3602,38 +3603,38 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/statustype">
 	<dct:title xml:lang="en">Status Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/22 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/22 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3fb279a7-a5c8-4409-a84b-4f3602a28932">
-	<skos:prefLabel xml:lang="en">ACQUIRED</skos:prefLabel>
-	<skos:definition xml:lang="en">TBD</skos:definition>
+	<skos:prefLabel>ACQUIRED</skos:prefLabel>
+	<skos:definition>TBD</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/57812431-9236-40ba-8955-2086f612e029">
-	<skos:prefLabel xml:lang="en">CANCELLED</skos:prefLabel>
-	<skos:definition xml:lang="en">TBD</skos:definition>
+	<skos:prefLabel>CANCELLED</skos:prefLabel>
+	<skos:definition>TBD</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/d86e5d33-5671-44cc-9038-0654806ab36a">
-	<skos:prefLabel xml:lang="en">FAILED</skos:prefLabel>
-	<skos:definition xml:lang="en">TBD</skos:definition>
+	<skos:prefLabel>FAILED</skos:prefLabel>
+	<skos:definition>TBD</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/cb477aab-a1f5-46ff-aa62-f2fa73aa267e">
-	<skos:prefLabel xml:lang="en">PLANNED</skos:prefLabel>
-	<skos:definition xml:lang="en">TBD</skos:definition>
+	<skos:prefLabel>PLANNED</skos:prefLabel>
+	<skos:definition>TBD</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3cc29a5c-d68b-4c74-9cf8-c4fa6ec2268a">
-	<skos:prefLabel xml:lang="en">POTENTIAL</skos:prefLabel>
-	<skos:definition xml:lang="en">TBD</skos:definition>
+	<skos:prefLabel>POTENTIAL</skos:prefLabel>
+	<skos:definition>TBD</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/e6522fd8-9858-43ef-86a8-8c9db4d6d771">
-	<skos:prefLabel xml:lang="en">REJECTED</skos:prefLabel>
-	<skos:definition xml:lang="en">TBD</skos:definition>
+	<skos:prefLabel>REJECTED</skos:prefLabel>
+	<skos:definition>TBD</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/3fb279a7-a5c8-4409-a84b-4f3602a28932">
@@ -3735,12 +3736,12 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/swathidentifiertype">
 	<dct:title xml:lang="en">Swath Identifier Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/22 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/22 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/bc6f33da-2a05-47ff-9e70-01606c036666">
-	<skos:prefLabel xml:lang="en">TBD</skos:prefLabel>
+	<skos:prefLabel>TBD</skos:prefLabel>
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
 	<skos:inScheme rdf:resource="https://earth.esa.int/concepts/concept_scheme/swathidentifiertype"/>
 </rdf:Description>
@@ -3756,28 +3757,28 @@
 
 <rdf:Description rdf:about="https://earth.esa.int/concepts/concept_scheme/timelinesstype">
 	<dct:title xml:lang="en">Timeliness Types</dct:title>
-	<dct:description xml:lang="en">None</dct:description>
-	<skos:changeNote xml:lang="en">2026/06/10 - Initial version</skos:changeNote>
+	<dct:description>None</dct:description>
+	<skos:changeNote>2026/06/10 - Initial version</skos:changeNote>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/273cef7e-7a57-4f3b-b22c-c3b123773779">
-	<skos:prefLabel xml:lang="en">NRT</skos:prefLabel>
-	<skos:definition xml:lang="en">Near Realtime</skos:definition>
+	<skos:prefLabel>NRT</skos:prefLabel>
+	<skos:definition>Near Realtime</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/cf01a208-c9ef-4796-8a70-cf1e2ae242fc">
-	<skos:prefLabel xml:lang="en">NOMINAL</skos:prefLabel>
-	<skos:definition xml:lang="en">Nominal</skos:definition>
+	<skos:prefLabel>NOMINAL</skos:prefLabel>
+	<skos:definition>Nominal</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/fb0acc0b-58a9-4c8a-8cc2-342b568084d1">
-	<skos:prefLabel xml:lang="en">NTC</skos:prefLabel>
-	<skos:definition xml:lang="en">Non-Time Critical</skos:definition>
+	<skos:prefLabel>NTC</skos:prefLabel>
+	<skos:definition>Non-Time Critical</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/f0d1a5c2-8d11-4f53-aa2c-8f96f46bddbb">
-	<skos:prefLabel xml:lang="en">STC</skos:prefLabel>
-	<skos:definition xml:lang="en">Short Time-Critical</skos:definition>
+	<skos:prefLabel>STC</skos:prefLabel>
+	<skos:definition>Short Time-Critical</skos:definition>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://earth.esa.int/concept/273cef7e-7a57-4f3b-b22c-c3b123773779">
