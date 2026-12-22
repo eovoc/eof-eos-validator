@@ -21,7 +21,7 @@ function toErrorObject(error: StacValidationError): ErrorObject {
 }
 
 
-function splitErrorsAndWarnings(errors: StacValidationError[]){
+export function splitErrorsAndWarnings(errors: StacValidationError[]){
   const warnings: ErrorObject[] = [];
   const remainingErrors: typeof errors = [];
 
