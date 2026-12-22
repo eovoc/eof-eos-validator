@@ -14,6 +14,7 @@ function SchemaCard({ result, type, stacVersion }: Readonly<{
 }>) {
   const label = schemaLabel(result.schema, type, stacVersion);
   const errors = result.errors ?? [];
+  const warnings = result.warnings ?? [];
 
   return (
     <section className="stac-card">
@@ -26,15 +27,24 @@ function SchemaCard({ result, type, stacVersion }: Readonly<{
       </header>
 
       {result.valid ? (
-        <div className="stac-card-body valid">Valid</div>
+        <div className="stac-card-body valid">
+            <p className="stac-card-status">Valid</p>
+        </div>
       ) : (
         <div className="stac-card-body invalid">
-          <p className="stac-card-status">
-            Invalid ({errors.length} error{errors.length === 1 ? "" : "s"})
-          </p>
-          {errors.length > 0 && <ErrorList errors={errors} title="errors" color="red" />}
+            <p className="stac-card-status">
+                Invalid ({errors.length} error{errors.length === 1 ? "" : "s"})
+            </p>
+            {errors.length > 0 && <ErrorList errors={errors} title="errors" color="red" />}
         </div>
       )}
+      {warnings.length > 0 &&
+        <div className="stac-card-body warning">
+            <p className="stac-card-status">
+                {warnings.length} warning{warnings.length === 1 ? "" : "s"}
+            </p>
+             <ErrorList errors={warnings} title="errors" color="orange" />
+        </div>}
     </section>
   );
 }

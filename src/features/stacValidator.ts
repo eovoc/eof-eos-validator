@@ -20,6 +20,24 @@ function toErrorObject(error: StacValidationError): ErrorObject {
   } as ErrorObject;
 }
 
+
+function splitErrorsAndWarnings(errors: StacValidationError[]){
+  const warnings: ErrorObject[] = [];
+  const remainingErrors: typeof errors = [];
+
+  const expectedErrorsMessages = ["must have property product:timeliness when property product:timeliness_category is present"];
+
+  for (const error of errors) {
+    if (error.message && expectedErrorsMessages.includes(error.message)) {
+      warnings.push(toErrorObject(error));
+    } else {
+      remainingErrors.push(error);
+    }
+  }
+
+  return { warnings, errors: remainingErrors };
+}
+
 function collectResults(report: StacValidationReport): ValidationResult[] {
   console.log("STAC Validation report: ",report);
 
@@ -33,22 +51,16 @@ function collectResults(report: StacValidationReport): ValidationResult[] {
   }
 
   results.push({schema: 'core', valid: report.results.core!.length < 1, errors : report.results.core!.map(toErrorObject)});
-  //DO not list 'custom' as we do not use it.
-  // results.push({schema: 'custom', valid: report.results.custom!.length < 1, errors : report.results.custom!.map(toErrorObject)});
 
   for (const [extension, errors] of Object.entries(report.results.extensions ?? {})) {
-    results.push({schema: extension, valid: errors.length < 1, errors: errors.map(toErrorObject)});
+    //TODO: filter known errors
+    const { warnings, errors: remainingErrors } = splitErrorsAndWarnings(errors);
+    results.push({schema: extension, valid: remainingErrors.length < 1, errors: remainingErrors.map(toErrorObject), warnings: warnings});
   }
 
   if (report.children.length > 0) {
     results.push(...report.children.flatMap(collectResults));
   }
-  //
-  // if(report.messages.length > 0){
-  //   for (const message of report.messages) {
-  //     results.push({schema: "other", valid: false, errors: report.messages.map(message => toErrorObject({ message }))});
-  //   }
-  // }
 
   console.log('results mapping:',results);
   return results;
