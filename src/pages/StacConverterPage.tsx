@@ -15,7 +15,7 @@ export default function StacConverterPage() {
 
   useEffect(() => { handleConvert(); }, []);  // eslint-disable-line react-hooks/exhaustive-deps
 
-  async function handleConvert() {
+  const handleConvert= useCallback(async (): Promise<void> => {
     if (!content) return;
     setLoading(true);
     setError(null);
@@ -41,9 +41,9 @@ export default function StacConverterPage() {
     } finally {
       setLoading(false);
     }
-  }
+  },[content,setLoading,setError,setStacContent]);
 
-  function handleDownload() {
+  const handleDownload = useCallback( ()=>{
     if (!stacContent) return;
     const blob = new Blob([stacContent], { type: "application/geo+json" });
     const url = URL.createObjectURL(blob);
@@ -52,10 +52,10 @@ export default function StacConverterPage() {
     a.download = "stac.json";
     a.click();
     URL.revokeObjectURL(url);
-  }
+  },[stacContent])
 
-  const handleValidate = useCallback(async (): Promise<void> => { {
-    // if (loading) return;
+  const handleValidate = useCallback(async (): Promise<void> => {
+    if (!stacContent) return;
     setValidationResult(null);
     console.log("[validator] starting validation");
     try {
@@ -69,7 +69,7 @@ export default function StacConverterPage() {
     } finally {
       setLoading(false);
     }
-  }}, [stacContent,setValidationResult,setError,setLoading]);
+  }, [stacContent,setValidationResult,setError,setLoading]);
 
   return (
     <>
@@ -101,7 +101,7 @@ export default function StacConverterPage() {
           Validate
         </button>
 
-        <button className="primary-btn" onClick={handleDownload} disabled={!stacContent}>
+        <button className="primary-btn" disabled={!stacContent} onClick={handleDownload}>
           Download
         </button>
       </div>
