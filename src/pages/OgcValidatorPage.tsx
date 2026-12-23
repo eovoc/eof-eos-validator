@@ -15,7 +15,6 @@ import {isZarrData} from "../utils/zarrUtil";
 // reads it in a state (see below), because assigning a module variable does not re-render.
 const defaultSchemaUrlReady: Promise<string> = loadSchema().then(toJsonDataUrl);
 
-
 function Documentation({dqcSchemaUrl, mdjSchemaUrl,defaultSchemaUrl, customSchemaUrl}: {dqcSchemaUrl: string,mdjSchemaUrl: string, defaultSchemaUrl: string | null, customSchemaUrl: string | null }){
 
   return(
@@ -63,6 +62,12 @@ export default function OgcValidatorPage() {
   const [dqcSchemaUrl] = useState("https://eovoc.github.io/eof-eos-validator/schemas/dqc.json");
   const [mdjSchemaUrl] = useState("https://eovoc.github.io/eof-eos-validator/schemas/mdj.json");
 
+  const ready = content !== null && !parseError;
+  let navigate = useNavigate();
+
+  const zarrValidator = new ZarrValidator();
+  const ogcValidator = new OgcValidator();
+
   useEffect(() => {
     let cancelled = false;
     defaultSchemaUrlReady
@@ -89,12 +94,6 @@ export default function OgcValidatorPage() {
     };
   }, [settings]);
 
-  const ready = content !== null && !parseError;
-  let navigate = useNavigate();
-
-  const zarrValidator = new ZarrValidator();
-  const ogcValidator = new OgcValidator();
-
   //Reset validation result when content has changed.
   useEffect(() => {
     setResult(null);
@@ -107,8 +106,8 @@ export default function OgcValidatorPage() {
     setEditorKey((key) => key + 1);
   }},[setParseError,setContent,setEditorKey]);
 
-  async function handleValidate() {
-    if (!ready) return;
+  const handleValidate = useCallback(async (): Promise<void> => {
+
     setLoading(true);
     setResult(null);
     setRuntimeError(null);
@@ -128,7 +127,7 @@ export default function OgcValidatorPage() {
     } finally {
       setLoading(false);
     }
-  }
+  }, [content,settings,ogcValidator,zarrValidator,setLoading,setResult,setRuntimeError]);
 
   return (
     <>
