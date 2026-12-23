@@ -1,5 +1,5 @@
-import {useContext, useState, useEffect, useCallback} from "react";
-import { JsonFileContext } from "../App";
+import {useState, useEffect, useCallback} from "react";
+import {useJsonFile} from "../context/JsonFileContext";
 import Editor from "@monaco-editor/react";
 import {convert} from "../services/stacConverter";
 import {StacReport, stacValidator} from "../features/stacValidator";
@@ -8,7 +8,7 @@ import {extractEarthObservationMetadata, isZarrData} from "../utils/zarrUtil";
 import DownloadJsonButton from "../components/DownloadJsonButton";
 
 export default function StacConverterPage() {
-  const { content } = useContext(JsonFileContext)!;
+  const { content } = useJsonFile();
   const [stacContent, setStacContent] = useState<string | undefined>(undefined);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<String | null>(null);

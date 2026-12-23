@@ -1,10 +1,11 @@
-import {useCallback, useContext, useEffect, useMemo, useState} from "react";
+import {useCallback, useEffect, useMemo, useState} from "react";
 import { useNavigate } from "react-router";
 import { buildCustomSchema, OgcValidator } from "../features/ogcValidator";
 import { ZarrValidator} from "../features/zarrValidator";
 import FileUploadCard from "../components/FileUploadCard";
 import {ValidationReport} from "../types/ValidationResult";
-import {JsonFileContext, SettingsFileContext} from "../App";
+import {useJsonFile} from "../context/JsonFileContext";
+import {useSettings} from "../context/SettingsContext";
 import ValidationReportPanel from "../components/ValidationReportPanel";
 import ExampleSelector from "../components/ExampleSelector";
 import {toJsonDataUrl} from "../utils/jsonUtil";
@@ -46,8 +47,8 @@ function Documentation({dqcSchemaUrl, mdjSchemaUrl,defaultSchemaUrl, customSchem
 }
 
 export default function OgcValidatorPage() {
-  const { content, setContent } = useContext(JsonFileContext)!;
-  const { settings } = useContext(SettingsFileContext)!;
+  const { content, setContent } = useJsonFile();
+  const { settings } = useSettings();
 
   const [result, setResult] = useState<ValidationReport | null>(null);
   const [loading, setLoading] = useState(false);

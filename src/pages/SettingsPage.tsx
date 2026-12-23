@@ -1,9 +1,9 @@
-import {useCallback, useContext, useRef, useState} from "react";
+import {useCallback, useRef, useState} from "react";
 import type {JSX} from "react";
 import type {IconBaseProps} from "react-icons";
 import {FiDownload, FiUpload, FiArrowLeft, FiArrowRight, FiRefreshCw} from "react-icons/fi";
-import {SettingsFileContext} from "../App";
-import {Settings, validate} from "../types/Settings";
+import {useSettings} from "../context/SettingsContext";
+import {validate} from "../types/Settings";
 import {getDefaultSettings, sortAscending} from "../utils/settingsUtil";
 import DownloadJsonButton from "../components/DownloadJsonButton";
 
@@ -18,7 +18,7 @@ const MoveRightIcon = FiArrowRight as Icon;
 
 export default function SettingsPage() {
 
-  const { settings, setSettings } = useContext(SettingsFileContext)!;
+  const { settings, setSettings } = useSettings();
 
   const [error, setError] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -31,7 +31,7 @@ export default function SettingsPage() {
     if (!file) return;
     const reader = new FileReader();
     reader.onload = (e) => {
-      let parsed: Settings;
+      let parsed: unknown;
       try {
         parsed = JSON.parse(e.target!.result as string);
       } catch(error) {
@@ -41,12 +41,11 @@ export default function SettingsPage() {
       }
 
       try{
-        validate(parsed);
-        if(!parsed.name){ parsed.name=settingsName}
-        if(!parsed.version){ parsed.version=settingsVersion}
-        const imported = parsed as Settings;
+        const imported = validate(parsed);
         setSettings({
           ...imported,
+          name: imported.name || settingsName,
+          version: imported.version || settingsVersion,
           optionalProperties: sortAscending(imported.optionalProperties),
           requiredProperties: sortAscending(imported.requiredProperties),
         });
