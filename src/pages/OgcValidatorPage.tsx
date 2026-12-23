@@ -1,4 +1,4 @@
-import {useContext, useEffect, useMemo, useState} from "react";
+import {useCallback, useContext, useEffect, useMemo, useState} from "react";
 import { useNavigate } from "react-router";
 import { buildCustomSchema, OgcValidator } from "../features/ogcValidator";
 import { ZarrValidator} from "../features/zarrValidator";
@@ -101,11 +101,11 @@ export default function OgcValidatorPage() {
   }, [content, settings]);
 
 
-  function handleExample(example: unknown) {
+  const handleExample =  useCallback((example: unknown)=> { {
     setParseError(null);
     setContent(example);
     setEditorKey((key) => key + 1);
-  }
+  }},[setParseError,setContent,setEditorKey]);
 
   async function handleValidate() {
     if (!ready) return;
@@ -133,7 +133,7 @@ export default function OgcValidatorPage() {
   return (
     <>
         <div className="toolbar">
-            <ExampleSelector onLoad={handleExample} />
+            <ExampleSelector onLoad={ (example)=>handleExample(example)} />
             <div className="toolbar-settings">{settings?.name} {settings?.version}</div>
         </div>
 
