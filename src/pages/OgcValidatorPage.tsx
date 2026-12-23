@@ -45,6 +45,9 @@ function Documentation({dqcSchemaUrl, mdjSchemaUrl,defaultSchemaUrl, customSchem
   );
 }
 
+const zarrValidator = new ZarrValidator();
+const ogcValidator = new OgcValidator();
+
 export default function OgcValidatorPage() {
   const { content, setContent } = useContext(JsonFileContext)!;
   const { settings } = useContext(SettingsFileContext)!;
@@ -65,8 +68,7 @@ export default function OgcValidatorPage() {
   const ready = content !== null && !parseError;
   let navigate = useNavigate();
 
-  const zarrValidator = new ZarrValidator();
-  const ogcValidator = new OgcValidator();
+
 
   useEffect(() => {
     let cancelled = false;
