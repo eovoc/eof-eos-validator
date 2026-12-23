@@ -1,4 +1,4 @@
-import { useContext, useState, useEffect } from "react";
+import {useContext, useState, useEffect, useCallback} from "react";
 import { JsonFileContext } from "../App";
 import Editor from "@monaco-editor/react";
 import {convert} from "../services/stacConverter";
@@ -54,14 +54,14 @@ export default function StacConverterPage() {
     URL.revokeObjectURL(url);
   }
 
-  async function handleValidate() {
-    if (loading) return;
+  const handleValidate = useCallback(async (): Promise<void> => { {
+    // if (loading) return;
     setValidationResult(null);
     console.log("[validator] starting validation");
     try {
       const result = await stacValidator(stacContent);
       setValidationResult(result);
-      console.log("[validator] done", validationResult);
+      console.log("[validator] done", result);
 
     } catch (e) {
       console.error("[validator] error", e);
@@ -69,7 +69,7 @@ export default function StacConverterPage() {
     } finally {
       setLoading(false);
     }
-  }
+  }}, [stacContent,setValidationResult,setError,setLoading]);
 
   return (
     <>
