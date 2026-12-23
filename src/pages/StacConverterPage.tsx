@@ -91,7 +91,8 @@ export default function StacConverterPage() {
           Validate
         </button>
 
-        <DownloadJsonButton filename="stac.json"
+        <DownloadJsonButton classname="primary-btn"
+                            filename="stac.json"
                             content={stacContent}
                             accept="application/geo+json"
                             disabled={!stacContent}

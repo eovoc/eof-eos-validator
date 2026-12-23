@@ -90,7 +90,7 @@ export default function SettingsPage() {
           <ImportIcon className="btn-icon" aria-hidden="true" />
           Import
         </button>
-        <DownloadJsonButton filename="custom-settings.json" content={settings}
+        <DownloadJsonButton classname="primary-btn" filename="custom-settings.json" content={settings}
                             accept={"application/json"} disabled={!settings}>
           <ExportIcon className="btn-icon" aria-hidden="true" /> Export
         </DownloadJsonButton>

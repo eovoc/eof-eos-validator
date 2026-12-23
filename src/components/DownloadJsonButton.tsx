@@ -4,12 +4,14 @@ import {prettyPrint} from "../utils/jsonUtil";
 export default function DownloadJsonButton(
     {
         children,
+        classname,
         filename,
         content,
         accept,
         disabled,
     }: {
         children: ReactNode;
+        classname: string;
         filename: string;
         content: unknown;
         accept: string;
@@ -30,7 +32,7 @@ export default function DownloadJsonButton(
     },[content, accept, filename]);
 
     return (
-        <button className="primary-btn" onClick={handleDownload} disabled={disabled}>
+        <button className={classname} onClick={handleDownload} disabled={disabled}>
             {children}
         </button>
             );
