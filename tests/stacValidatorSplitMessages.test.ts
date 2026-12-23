@@ -8,13 +8,15 @@ jest.mock("stac-node-validator", () => ({ __esModule: true, default: jest.fn() }
 
 const TIMELINESS_MESSAGE =
     "must have property product:timeliness when property product:timeliness_category is present";
+const TIMELINESS_WARNING_MESSAGE =
+    "product:timeliness should be present when product:timeliness_category is present";
 
 describe("splitErrorsAndWarnings", () => {
     it("returns empty warnings and errors for an empty input", () => {
         expect(splitErrorsAndWarnings([])).toEqual({ warnings: [], errors: [] });
     });
 
-    it("moves only the expected error to the warnings", () => {
+    it("moves only the expected error to the warnings, with its new message", () => {
         const expected: StacValidationError = {
             keyword: "dependentRequired",
             instancePath: "/properties",
@@ -39,7 +41,7 @@ describe("splitErrorsAndWarnings", () => {
                 instancePath: "/properties",
                 schemaPath: "#/dependentRequired",
                 params: { property: "product:timeliness_category", missingProperty: "product:timeliness" },
-                message: TIMELINESS_MESSAGE,
+                message: TIMELINESS_WARNING_MESSAGE,
             },
         ]);
     });
@@ -58,6 +60,23 @@ describe("splitErrorsAndWarnings", () => {
 
     it("keeps errors without a message", () => {
         const input: StacValidationError[] = [{ instancePath: "/properties" }];
+
+        const { warnings, errors } = splitErrorsAndWarnings(input);
+
+        expect(warnings).toEqual([]);
+        expect(errors).toEqual(input);
+    });
+
+    it("does not change the input error", () => {
+        const input: StacValidationError = { message: TIMELINESS_MESSAGE };
+
+        splitErrorsAndWarnings([input]);
+
+        expect(input.message).toBe(TIMELINESS_MESSAGE);
+    });
+
+    it("does not match messages that are names of built-in object properties", () => {
+        const input: StacValidationError[] = [{ message: "toString" }, { message: "constructor" }];
 
         const { warnings, errors } = splitErrorsAndWarnings(input);
 

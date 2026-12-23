@@ -20,16 +20,30 @@ function toErrorObject(error: StacValidationError): ErrorObject {
   } as ErrorObject;
 }
 
+const expectedErrorsMessages = new Map<string, string>([
+  ["must have property product:timeliness when property product:timeliness_category is present", "test"]
+]);
+
+export function transformErrorMessage(stacValidationError: StacValidationError): StacValidationError{
+
+    if(stacValidationError.message){
+      const transformedErrorMessage = expectedErrorsMessages.get(stacValidationError.message);
+      if(transformedErrorMessage){
+        stacValidationError = { instancePath: stacValidationError.instancePath, message: transformedErrorMessage};
+      }
+    }
+
+    return stacValidationError;
+}
+
 
 export function splitErrorsAndWarnings(errors: StacValidationError[]){
   const warnings: ErrorObject[] = [];
   const remainingErrors: typeof errors = [];
 
-  const expectedErrorsMessages = ["must have property product:timeliness when property product:timeliness_category is present"];
-
   for (const error of errors) {
-    if (error.message && expectedErrorsMessages.includes(error.message)) {
-      warnings.push(toErrorObject(error));
+    if (error.message && expectedErrorsMessages.has(error.message)) {
+      warnings.push(toErrorObject(transformErrorMessage(error)));
     } else {
       remainingErrors.push(error);
     }
@@ -53,7 +67,8 @@ function collectResults(report: StacValidationReport): ValidationResult[] {
   results.push({schema: 'core', valid: report.results.core!.length < 1, errors : report.results.core!.map(toErrorObject)});
 
   for (const [extension, errors] of Object.entries(report.results.extensions ?? {})) {
-    //TODO: filter known errors
+    //TODO: filter known errors. TODO: use a better approcah to iterate only once ?
+    // -> functions should process only 1 error at a time and call by a map/loop.
     const { warnings, errors: remainingErrors } = splitErrorsAndWarnings(errors);
     results.push({schema: extension, valid: remainingErrors.length < 1, errors: remainingErrors.map(toErrorObject), warnings: warnings});
   }
