@@ -5,6 +5,7 @@ import {FiDownload, FiUpload, FiArrowLeft, FiArrowRight, FiRefreshCw} from "reac
 import {SettingsFileContext} from "../App";
 import {Settings, validate} from "../types/Settings";
 import {getDefaultSettings, sortAscending} from "../utils/settingsUtil";
+import DownloadJsonButton from "../components/DownloadJsonButton";
 
 // TS 4.9 rejects components typed as returning ReactNode (react-icons + @types/react 19),
 // so narrow the icon types to return JSX.Element.
@@ -60,17 +61,6 @@ export default function SettingsPage() {
     reader.readAsText(file);
   },[setSettings,setError]);
 
-  const  handleExport = useCallback((settings: Settings | null)=> {
-    if (!settings) return;
-    const blob = new Blob([JSON.stringify(settings, null, 2)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = "custom-settings.json";
-    a.click();
-    URL.revokeObjectURL(url);
-  },[]);
-
   const moveProperty = useCallback((property: string, to: "required" | "optional") => {
     if (!settings) return;
     const from = to === "required" ? settings.optionalProperties : settings.requiredProperties;
@@ -100,10 +90,10 @@ export default function SettingsPage() {
           <ImportIcon className="btn-icon" aria-hidden="true" />
           Import
         </button>
-        <button className="primary-btn" onClick={() => handleExport(settings)} disabled={!settings}>
-          <ExportIcon className="btn-icon" aria-hidden="true" />
-          Export
-        </button>
+        <DownloadJsonButton filename="custom-settings.json" content={settings}
+                            accept={"application/json"} disabled={!settings}>
+          <ExportIcon className="btn-icon" aria-hidden="true" /> Export
+        </DownloadJsonButton>
       </div>
       <input
           ref={fileInputRef}

@@ -5,6 +5,7 @@ import {convert} from "../services/stacConverter";
 import {StacReport, stacValidator} from "../features/stacValidator";
 import StacValidationReport from "../components/StacValidationReport";
 import {extractEarthObservationMetadata, isZarrData} from "../utils/zarrUtil";
+import DownloadJsonButton from "../components/DownloadJsonButton";
 
 export default function StacConverterPage() {
   const { content } = useContext(JsonFileContext)!;
@@ -42,17 +43,6 @@ export default function StacConverterPage() {
       setLoading(false);
     }
   },[content,setLoading,setError,setStacContent]);
-
-  const handleDownload = useCallback( ()=>{
-    if (!stacContent) return;
-    const blob = new Blob([stacContent], { type: "application/geo+json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = "stac.json";
-    a.click();
-    URL.revokeObjectURL(url);
-  },[stacContent])
 
   const handleValidate = useCallback(async (): Promise<void> => {
     if (!stacContent) return;
@@ -101,9 +91,13 @@ export default function StacConverterPage() {
           Validate
         </button>
 
-        <button className="primary-btn" disabled={!stacContent} onClick={handleDownload}>
+        <DownloadJsonButton filename="stac.json"
+                            content={stacContent}
+                            accept="application/geo+json"
+                            disabled={!stacContent}
+        >
           Download
-        </button>
+        </DownloadJsonButton>
       </div>
 
       {error && <div className="parse-error">⚠ {error}</div>}
